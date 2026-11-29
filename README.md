@@ -1,4 +1,4 @@
-# Nonlinear 6DoF trim, linearization and flying qualities assessment for the GARTEUR RCAM
+# NONLINEAR 6DOF TRIM, LINEARIZATION AND FLYING QUALITIES ASSESSMENT FOR THE GARTEUR RCAM
 
 Flight dynamics toolkit for the twin engine Research Civil Aircraft Model (RCAM), which was developed by the Group for Aeronautical Research and Technology in Europe (GARTEUR[1][2]).
 
