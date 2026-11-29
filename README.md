@@ -40,7 +40,7 @@ The following parameters are proposed:
 Displays the aircraft information, selected flight condition, and the **MIL-HDBK-1797A** reference standard used for flying qualities evaluation.
 
 ![Summary description](img/summary.png)
-<img src="img/summary.png" width="200" height="100">
+<img src="img/summary.png" width="861" height="272">
 2. **Trim Condition Results** 
 
 Two summary tables are outputed: the steady-state equilibrium vector $x_0$ and the corresponding trim control inputs $u_e$. These vectors were found via SLSQP (converging to a residual of $2.76 \times 10^{-9}$)
