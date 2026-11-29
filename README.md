@@ -39,9 +39,6 @@ The following parameters are proposed:
 
 Displays the aircraft information, selected flight condition, and the **MIL-HDBK-1797A** reference standard used for flying qualities evaluation.
 
-<img src="img/summary.png" width="500" height="160">
-
-
 <img src="img/summary.png" width="500">
 
 
@@ -53,7 +50,7 @@ Notice that at $V_a = 85\text{ m/s}$, straight-and-level equilibrium is maintain
 
 NOTE: These vectors are important to initialize an online simulation in the steady state, straight and level flight condition, also for linearize the nonlinear system and as a reference for control system design.
 
-![Trim tables](img/trim_tables.png)
+<img src="img/trim_tables.png" width="500">
 
 3.	**Decoupled linearized state and control matrices ($A, B$)** 
 
