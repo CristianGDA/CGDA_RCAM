@@ -39,7 +39,8 @@ The following parameters are proposed:
 
 Displays the aircraft information, selected flight condition, and the **MIL-HDBK-1797A** reference standard used for flying qualities evaluation.
 
-<img src="img/summary.png" width="500">
+<center><img src="img/summary.png" width="500"></center>
+
 
 
 2. **Trim Condition Results** 
