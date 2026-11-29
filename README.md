@@ -41,6 +41,9 @@ Displays the aircraft information, selected flight condition, and the **MIL-HDBK
 
 <center><img src="img/summary.png" width="500"></center>
 
+<p align="center">
+  <img src="img/summary.png" width="500" alt="Summary description">
+</p>
 
 
 2. **Trim Condition Results** 
