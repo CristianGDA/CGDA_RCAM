@@ -39,8 +39,6 @@ The following parameters are proposed:
 
 Displays the aircraft information, selected flight condition, and the **MIL-HDBK-1797A** reference standard used for flying qualities evaluation.
 
-<center><img src="img/summary.png" width="500"></center>
-
 <p align="center">
   <img src="img/summary.png" width="500" alt="Summary description">
 </p>
@@ -54,30 +52,42 @@ Notice that at $V_a = 85\text{ m/s}$, straight-and-level equilibrium is maintain
 
 NOTE: These vectors are important to initialize an online simulation in the steady state, straight and level flight condition, also for linearize the nonlinear system and as a reference for control system design.
 
-<img src="img/trim_tables.png" width="500">
+<p align="center">
+  <img src="img/trim_tables.png" width="500">
+</p>
 
 3.	**Decoupled linearized state and control matrices ($A, B$)** 
 
 Presents the longitudinal ($4 \times 4$) and lateral-directional ($5 \times 5$) state and control matrices extracted around the trim condition using central finite differences. These matrices enables local stability analysis and linear flight control law design.
 
-![State and control matrices](img/matrices.png)
+<p align="center">
+  <img src="img/matrices.png" width="500">
+</p>
+
 
 
 4. **Dynamic Stability & Flying Qualities Assessment**
    
 Summarizes the modal parameters for all flight modes and evaluates Level 1 compliance against **MIL-HDBK-1797A** for Class III, Category B.
 
-![Stability and flying qualities](img/stability.png)
+<p align="center">
+  <img src="img/stability.png" width="500">
+</p>
 
 
 5. ### Nonlinear doublet response 
 It is presented a plotting menu which allows you to evaluate doublet responses across any of the five control inputs (perturbation parameters such as amplitude, pulse width, and start time of the doublet input can be configured in `doublet_response.py`): 
 
-![Responses](img/plot_menu.png)
+<p align="center">
+  <img src="img/plot_menu.png" width="500">
+</p>
+
 
 In this example, it is presented the response to a symmetric **$\pm 3^\circ$ engine throttle doublet** applied around the equilibrium throttle setting ($\delta_{th1,2} = 4.70^\circ \pm 3^\circ$), starting at $t = 10\text{ s}$ with a $5\text{ s}$ pulse duration per half-cycle ($10\text{–}15\text{ s}$ positive pulse, $15\text{–}20\text{ s}$ negative pulse):
 
-![Engine throttle doublet response](img/engine_doublet.png)
+<p align="center">
+  <img src="img/engine_doublet.png" width="600">
+</p>
 
 Three subplots are presented:
 
@@ -87,7 +97,10 @@ Three subplots are presented:
 
 Another interesting plot is the rudder doublet commanded and actuated response, which it is possible to visualize coupling between yaw and roll visualizing dutch roll mode and spiral.
 
-![Rudder doublet response](img/rudder_doublet.png)
+<p align="center">
+  <img src="img/rudder_doublet.png" width="600">
+</p>
+
 
 ## REFERENCES
 [1] P.F. Lambrechts et al. Robust flight control design challenge problem formulation and manual: the research civil aircraft (RCAM). Technical Publication TP-088-3, Group for aeronautical research and technology in Europe GARTEUR-FM(AG08), 1995.
