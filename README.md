@@ -41,6 +41,10 @@ Displays the aircraft information, selected flight condition, and the **MIL-HDBK
 
 <img src="img/summary.png" width="500" height="160">
 
+
+<img src="img/summary.png" width="500">
+
+
 2. **Trim Condition Results** 
 
 Two summary tables are outputed: the steady-state equilibrium vector $x_0$ and the corresponding trim control inputs $u_e$. These vectors were found via SLSQP (converging to a residual of $2.76 \times 10^{-9}$)
