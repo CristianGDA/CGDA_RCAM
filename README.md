@@ -36,9 +36,9 @@ The following nominal flight condition inputs are used for the results:
 - **Initial altitude $h$:** `1000 m`
 
 ---------------
->### CONSOLE OUTPUTS RESULTS
+>### CONSOLE OUTPUTS
 
-1. **Simulation Header & Summary**
+#### 1. **Simulation Header & Summary**
 
 Displays the aircraft information, selected flight condition, and the **MIL-HDBK-1797A** reference standard used for flying qualities evaluation.
 
@@ -47,13 +47,14 @@ Displays the aircraft information, selected flight condition, and the **MIL-HDBK
 </p>
 
 
-2. **Trim Condition Results** 
+#### 2. **Trim Condition Results** 
 
-Two summary tables are outputed: the steady state trim condition vector $x_0$ and the corresponding trim control inputs $u_e$ required to ensure steady state trim condition. These vectors were found via SLSQP (converging to a residual of $8.9467 \times 10^{-10}$)
+Two summary tables are shown: the steady state trim vector $x_0$ and the control input vector $u_e$ required to maintain trim condition. These vectors are computed via SLSQP, converging to a residual of $8.9467 \times 10^{-10}$
 
-Notice that desired trim velocity $V_a = 85\text{ m/s}$, straight and level trim condition is maintained with $\theta = \alpha = 0.3364^\circ$. It requires to deflect elevator: $\delta_e = -5.9688^\circ$, and symmetric throttle: $\delta_{th1} = \delta_{th2} = 4.5644^\circ$ which is within actuator limits (at $140\text{ m/s}$ the engines reach upper thrust saturation).
+At the desired trim velocity $V_a = 85\text{m/s}$, straight and level is maintained with $\theta = \alpha = 0.3364^\circ$. It requires a elevator deflection of $\delta_e = -5.9689^\circ$, and symmetric throttle settings of $\delta_{th1} = \delta_{th2} = 4.5651^\circ$ which is within actuator limits.
 
-NOTE: These vectors are important to initialize an online simulation in the steady state, straight and level flight condition, also for linearize the nonlinear system and as a reference for control system design.
+> [!TIP]
+> These trim vectors ( $x_0$,  $u_e$) are used to initialize the nonlinear time domain simulation in steady state, straight and level flight condition. They are also used to linearize around the trim and for control system design.
 
 <p align="center">
   <img src="img/trim_tables.png" width="500">
