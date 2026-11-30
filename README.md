@@ -46,9 +46,9 @@ Displays the aircraft information, selected flight condition, and the **MIL-HDBK
 
 2. **Trim Condition Results** 
 
-Two summary tables are outputed: the steady-state equilibrium vector $x_0$ and the corresponding trim control inputs $u_e$. These vectors were found via SLSQP (converging to a residual of $2.76 \times 10^{-9}$)
+Two summary tables are outputed: the steady state trim condition vector $x_0$ and the corresponding trim control inputs $u_e$ required to ensure steady state trim condition. These vectors were found via SLSQP (converging to a residual of $8.9467 \times 10^{-10}$)
 
-Notice that at $V_a = 85\text{ m/s}$, straight-and-level equilibrium is maintained with $\theta = \alpha = 0.85^\circ$. It requires an elevator deflection $\delta_e = -10.19^\circ$, and symmetric throttle $\delta_{th1} = \delta_{th2} = 4.70^\circ$ which is within actuator limits (at $140\text{ m/s}$ the engines reach upper thrust saturation).
+Notice that desired trim velocity $V_a = 85\text{ m/s}$, straight and level trim condition is maintained with $\theta = \alpha = 0.3364^\circ$. It requires to deflect elevator: $\delta_e = -5.9688^\circ$, and symmetric throttle: $\delta_{th1} = \delta_{th2} = 4.5644^\circ$ which is within actuator limits (at $140\text{ m/s}$ the engines reach upper thrust saturation).
 
 NOTE: These vectors are important to initialize an online simulation in the steady state, straight and level flight condition, also for linearize the nonlinear system and as a reference for control system design.
 
