@@ -11,7 +11,7 @@ This program computes and evaluates the aircraft dynamics in a steady, straight 
 2. **Actuator and engine dynamics:** Models first order actuators and engine with position and rate saturations for control inputs ($\delta_a$, $\delta_e$, $\delta_r$, $\delta_{th1}$, $\delta_{th2}$).
 3. **Trim solver:** Computes the steady state, straight and level flight condition via constrained numerical optimization (SLSQP).
 4. **Numerical linearization:** Extracts decoupled longitudinal and lateral/directional state space matrices ($A$, $B$) via central finite differences.
-5. **Flying qualities assessment:** Evaluates flight modes against **MIL-HDBK-1797A (Class III, Category B)** Level 1 criteria[4].
+5. **Flying qualities assessment:** Evaluates flight modes against **MIL-HDBK-1797A (Class III, Category B)** Level 1 criteria[3].
 6. **Nonlinear time domain response:** Compares ideal (instantaneous) control inputs against modeled actuator and engine dynamics with rate and position limits under control surface and engine throttle doublet inputs.
 
 ## RESULTS
@@ -107,6 +107,4 @@ Another interesting plot is the rudder doublet commanded and actuated response, 
 
 [2] J.-F. Magni, S. Bennani, and J. Terlouw, Robust Flight Control, A Design Challenge (GARTEUR). Berlin, Germany: Springer-Verlag, 1997, vol. 224, Lecture Notes in Control and Information Sciences.
 
-[3] Brian L. Stevens, Frank L. Lewis, Eric N. Johnson, Aircraft control and simulation, Controls Design and Autonomous Systems, 3rd edition Wiley 2016.
-
-[4] U.S. Department of Defense, "Flying Qualities of Piloted Aircraft", Military Handbook MIL-HDBK-1797A, Dec. 19, 1997.
+[3] U.S. Department of Defense, "Flying Qualities of Piloted Aircraft", Military Handbook MIL-HDBK-1797A, Dec. 19, 1997.
