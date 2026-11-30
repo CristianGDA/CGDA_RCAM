@@ -1,18 +1,18 @@
 # NONLINEAR 6DOF TRIM, LINEARIZATION AND FLYING QUALITIES ASSESSMENT FOR THE GARTEUR RCAM
 
-Flight dynamics toolkit for the twin engine Research Civil Aircraft Model (RCAM), which was developed by the Group for Aeronautical Research and Technology in Europe (GARTEUR[1][2]).
+Flight dynamics toolkit for the twin engine Research Civil Aircraft Model (RCAM), which was developed by the Group for Aeronautical Research and Technology in Europe (GARTEUR[1, 2]).
 
-> **Theoretical background:** The derivation of the 6 DoF equations of motion, reference frames, and RCAM physical, geometry and aerodynamic parameters is detailed in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) (in Spanish) of my thesis. The trim computation and numerical linearization algorithms (originally developed in MATLAB/Simulink) are documented in [Chapter 3](thesis_extract/chapter_3_trim_linearization.pdf) (in Spanish).
+> **RCAM background:** The derivation of the 6DoF equations of motion with the reference frames, and RCAM physical, geometric and aerodynamic parameters is detailed in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) (in Spanish) of my thesis. The trim computation and numerical linearization algorithms (originally developed in MATLAB/Simulink) are documented in [Chapter 3](thesis_extract/chapter_3_trim_linearization.pdf) (in Spanish).
 
 ## OVERVIEW
 This program computes and evaluates the aircraft dynamics in a steady, straight and level flight condition through the following implementations:
 
-1. **Nonlinear 6DoF RCAM dynamics**: Implements the GARTEUR RCAM equations of motion including mass, inertia, and geometric parameters, aerodynamic forces and moments, and twin engine propulsion.
-2. **Actuator & Engine Dynamics:** Models first order actuators with position and rate saturations for control inputs ($\delta_a$, $\delta_e$, $\delta_r$, $\delta_{th1}$, $\delta_{th2}$).
-3. **Trim solver**: Computes the steady state, straight and level flight condition via constrained numerical optimization (SLSQP).
-4. **Numerical linearization**: Extracts decoupled longitudinal and lateral/directional state space matrices ($A$, $B$) via central finite differences.
-5. **Flying qualities assessment**: Evaluates flight modes against **MIL-HDBK-1797A (Class III, Category B)** Level 1 criteria[4].
-6. **Nonlinear time domain response**: Compares ideal (instantaneous) control inputs against first order actuator and engine dynamics with rate and position limits under control surface and engine throttle doublet inputs.
+1. **Nonlinear 6DoF RCAM dynamics:** Implements the GARTEUR RCAM equations of motion including mass, inertia, and geometric parameters, aerodynamic forces and moments, and twin engine propulsion.
+2. **Actuator and engine dynamics:** Models first order actuators and engine with position and rate saturations for control inputs ($\delta_a$, $\delta_e$, $\delta_r$, $\delta_{th1}$, $\delta_{th2}$).
+3. **Trim solver:** Computes the steady state, straight and level flight condition via constrained numerical optimization (SLSQP).
+4. **Numerical linearization:** Extracts decoupled longitudinal and lateral/directional state space matrices ($A$, $B$) via central finite differences.
+5. **Flying qualities assessment:** Evaluates flight modes against **MIL-HDBK-1797A (Class III, Category B)** Level 1 criteria[4].
+6. **Nonlinear time domain response:** Compares ideal (instantaneous) control inputs against modeled actuator and engine dynamics with rate and position limits under control surface and engine throttle doublet inputs.
 
 ## RESULTS
 
