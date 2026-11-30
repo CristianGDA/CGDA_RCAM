@@ -16,7 +16,7 @@ This program computes and evaluates the aircraft dynamics in a steady, straight 
 
 ## RESULTS
 
-> #### TERMINAL INPUTS
+> ### TERMINAL INPUTS
 Running "RCAM_main.py", the terminal will require two input to define the steady state, straight and level flight condition.
 
 **Desired trim velocity $V_a$:** Because the RCAM aerodynamic model is defined for the approach envelope, valid trim airspeed range converges from `60 m/s` to `140 m/s` (near upper engine thrust saturation). 
@@ -25,7 +25,7 @@ Running "RCAM_main.py", the terminal will require two input to define the steady
 
 **NOTE: Aircraft configuration:** Mass, inertia tensor, center of gravity position, geometric properties and others can be modified in `rcam_parameters.py` or reassigned on the parameter dataclass instance in `RCAM_main.py`. The complete parameter tables, ranges and limits of the RCAM are presented in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) of my thesis.
 
-The following nominal flight condition is used for the results below: 
+The following nominal flight condition inputs are used for the results: 
 (default CG position $X_{cg} = 0.23\bar{c}$, $Y_{cg} = 0.0\bar{c}$, $Z_{cg} = 0.10\bar{c}$):
 
 - **Desired trim velocity $V_a$:** `85 m/s` 
@@ -33,7 +33,7 @@ The following nominal flight condition is used for the results below:
 - **Initial altitude $h$:** `1000 m`
 
 ---------------
-### Console outputs
+>### CONSOLE OUTPUTS RESULTS
 
 1. **Simulation Header & Summary**
 
