@@ -23,7 +23,8 @@ Running "RCAM_main.py", the terminal will require two input to define the steady
 
 **Initial altitude $h$:** Sets as initial altitude reference for time domain responses. From GARTEUR RCAM specification[1, 2], air density is assumed constant at standard sea level conditions ($\rho = 1.225\text{ kg/m}^3$) regardless of altitude.
 
-> [!NOTE]**NOTE: Aircraft configuration:** Mass, inertia tensor, center of gravity position, geometric properties and others can be modified in `rcam_parameters.py` or reassigned on the parameter dataclass instance in `RCAM_main.py`. The complete parameter tables, ranges and limits of the RCAM are presented in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) of my thesis.
+> [!NOTE]
+> **NOTE: Aircraft configuration:** Mass, inertia tensor, center of gravity position, geometric properties and others can be modified in `rcam_parameters.py` or reassigned on the parameter dataclass instance in `RCAM_main.py`. The complete parameter tables, ranges and limits of the RCAM are presented in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) of my thesis.
 
 The following nominal flight condition inputs are used for the results: 
 (default CG position $X_{cg} = 0.23\bar{c}$, $Y_{cg} = 0.0\bar{c}$, $Z_{cg} = 0.10\bar{c}$):
