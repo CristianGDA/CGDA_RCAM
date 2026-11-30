@@ -16,7 +16,7 @@ This program computes and evaluates the aircraft dynamics in a steady, straight 
 
 ## RESULTS
 
-### Terminal inputs
+#### TERMINAL INPUTS
 Executing "RCAM_main.py", the terminal will require the following input at terminal to achieve the goal of steady state flight condition.
 
 **Desired trim velocity $V_a$:** because the RCAM aerodynamic model is defined for the approach envelope, valid trim speeds comes from `60 m/s` (near minimum thrust margin) to `140 m/s` (near upper engine thrust saturation). 
