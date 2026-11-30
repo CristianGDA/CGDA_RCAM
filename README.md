@@ -22,7 +22,7 @@ Running "RCAM_main.py", the terminal will require two input to define the steady
 **Desired trim velocity $V_a$:** Because the RCAM aerodynamic model is defined for the approach envelope, valid trim airspeed range converges from `60 m/s` to `140 m/s` (near upper engine thrust saturation). 
 
 **Initial altitude $h$:** Sets as initial altitude reference for time domain responses. From GARTEUR RCAM specification[1, 2], air density is assumed constant at standard sea level conditions ($\rho = 1.225\text{ kg/m}^3$) regardless of altitude.
-
+ 
 **NOTE: Aircraft configuration:** Mass, inertia tensor, center of gravity position, geometric properties and others can be modified in `rcam_parameters.py` or reassigned on the parameter dataclass instance in `RCAM_main.py`. The complete parameter tables, ranges and limits of the RCAM are presented in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) of my thesis.
 
 The following nominal flight condition inputs are used for the results: 
