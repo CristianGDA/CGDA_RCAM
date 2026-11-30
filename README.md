@@ -53,7 +53,7 @@ Two summary tables are shown: the steady state trim vector $x_0$ and the control
 
 At the desired trim velocity $V_a = 85\text{m/s}$, straight and level is maintained with $\theta = \alpha = 0.3364^\circ$. It requires a elevator deflection of $\delta_e = -5.9689^\circ$, and symmetric throttle settings of $\delta_{th1} = \delta_{th2} = 4.5651^\circ$ which is within actuator limits.
 
-> [!TIP]
+> [!NOTE]
 > These trim vectors ( $x_0$,  $u_e$) are used to initialize the nonlinear time domain simulation in steady state, straight and level flight condition. They are also used to linearize around the trim and for control system design.
 
 <p align="center">
