@@ -17,16 +17,16 @@ This program computes and evaluates the aircraft dynamics in a steady, straight 
 ## RESULTS
 
 > #### TERMINAL INPUTS
-Executing "RCAM_main.py", the terminal will require the following input at terminal to achieve the goal of steady state flight condition.
+Running "RCAM_main.py", the terminal will require two input to define the steady state, straight and level flight condition.
 
-**Desired trim velocity $V_a$:** because the RCAM aerodynamic model is defined for the approach envelope, valid trim speeds comes from `60 m/s` (near minimum thrust margin) to `140 m/s` (near upper engine thrust saturation). 
+**Desired trim velocity $V_a$:** Because the RCAM aerodynamic model is defined for the approach envelope, valid trim airspeed range converges from `60 m/s` to `140 m/s` (near upper engine thrust saturation). 
 
-**Initial altitude $h$:** used as reference at sea level, density will keep constant in all altitude, $\rho = 1.225\text{ kg/m}^3$.
+**Initial altitude $h$:** Sets as initial altitude reference for time domain responses. From GARTEUR RCAM specification[1, 2], air density is assumed constant at standard sea level conditions ($\rho = 1.225\text{ kg/m}^3$) regardless of altitude.
 
-**NOTE: Aircraft configuration:** Mass, inertia tensor, center of gravity position, geometric properties and others can be modified in `rcam_parameters.py` or using dot notation to set values to the dataclass directly in `RCAM_main.py`, (tables of RCAM parameters and limits are presented in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) of my thesis extract).
+**NOTE: Aircraft configuration:** Mass, inertia tensor, center of gravity position, geometric properties and others can be modified in `rcam_parameters.py` or reassigned on the parameter dataclass instance in `RCAM_main.py`. The complete parameter tables, ranges and limits of the RCAM are presented in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) of my thesis.
 
-------------------
-The following required input parameters for trim velocity desired are proposed:
+The following nominal flight condition is used for the results below: 
+(default CG position $X_{cg} = 0.23\bar{c}$, $Y_{cg} = 0.0\bar{c}$, $Z_{cg} = 0.10\bar{c}$):
 
 - **Desired trim velocity $V_a$:** `85 m/s` 
 
