@@ -62,7 +62,7 @@ At the desired trim velocity $V_a = 85\text{m/s}$, straight and level is maintai
 
 3.	**Decoupled linearized state space matrices ($A, B$)** 
 
-Shows the linearized ($9 \times 9$) state matrix (reordered into decoupled longitudinal ($4 \times 4$) and lateral/directional ($5 \times 5$) submatrices) and ($9 \times 5$) control matrix via central finite differences. These matrices enable modal stability analysis and linear flight control system design.
+Prints the linearized ($9 \times 9$) state matrix (reordered into decoupled longitudinal ($4 \times 4$) and lateral/directional ($5 \times 5$) submatrices) and ($9 \times 5$) control matrix via central finite differences. These matrices enable modal stability analysis and linear flight control system design.
 
 <p align="center">
   <img src="img/matrices.png" width="500">
