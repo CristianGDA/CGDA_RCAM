@@ -72,7 +72,7 @@ Prints the linearized ($9 \times 9$) state matrix (reordered into decoupled long
 
 #### 4. **Dynamic Stability & Flying Qualities Assessment**
    
-Summarizes the modal parameters for longitudinal and lateral/directional flight modes and evaluates Level 1 compliance against **MIL-HDBK-1797A** for Class III, Category B[4].
+Summarizes the modal parameters for longitudinal and lateral/directional flight modes and evaluates Level 1 compliance against **MIL-HDBK-1797A**[4] for Class III (Large, heavy, low-to-medium maneuverability aircraft transport), Category B (Cruise).
 
 > [!NOTE]
 > **FLYING QUALITIES LEVELS:** From MIL-HDBK-1797 [4], flying qualities are graded by pilot workload and mission effectiveness rather than strict stability.
