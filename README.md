@@ -79,7 +79,7 @@ Summarizes the modal parameters for longitudinal and lateral/directional flight 
 </p>
 
 > [!NOTE]
-> **FLYING QUALITIES LEVELS:** From MIL-HDBK-1797 [4], flying qualities are graded by pilot workload and mission effectiveness rather than strict stability:
+> **FLYING QUALITIES LEVELS:** From MIL-HDBK-1797 [4], flying qualities are graded by pilot workload and mission effectiveness rather than strict stability.
 > - **Level 1, Satisfactory quality:** Indicates qualities clearly adequate for the mission flight phase. Desired performance is achievable with no more than minimal pilot compensation.
 > - **Level 2, Acceptable quality:** Flying qualities adequate to accomplish the mission Flight Phase, but some increase in pilot workload or degradation in mission effectiveness, or both, exists.
 > - **Level 3, Controllable quality:** The aircraft can still be controlled safely, though pilot workload is excessive or mission effectiveness is inadequate.
