@@ -72,12 +72,16 @@ Prints the linearized ($9 \times 9$) state matrix (reordered into decoupled long
 
 4. **Dynamic Stability & Flying Qualities Assessment**
    
-Summarizes the modal parameters for all flight modes and evaluates Level 1 compliance against **MIL-HDBK-1797A** for Class III, Category B.
+Summarizes the modal parameters for longitudinal and lateral/directional flight modes and evaluates Level 1 compliance against **MIL-HDBK-1797A** for Class III, Category B[4].
 
 <p align="center">
   <img src="img/stability.png" width="500">
 </p>
 
+> **Note Flying qualities levels:** From MIL-HDBK-1797 [4], flying qualities are graded by pilot workload and mission effectiveness rather than strict stability:
+> **Level 1 Satisfactory quality:** Indicates qualities clearly adequate for the mission flight phase. Desired performance is achievable with no more than minimal pilot compensation.
+> **Level 2 Acceptable quality:** Flying qualities adequate to accomplish the mission Flight Phase, but some increase in pilot workload or degradation in mission effectiveness, or both, exists.
+> **Level 3 Controllable quality:** The aircraft can still be controlled safely, though pilot workload is excessive or mission effectiveness is inadequate.
 
 5. ### Nonlinear doublet response 
 It is presented a plotting menu which allows you to evaluate doublet responses across any of the five control inputs (perturbation parameters such as amplitude, pulse width, and start time of the doublet input can be configured in `doublet_response.py`): 
