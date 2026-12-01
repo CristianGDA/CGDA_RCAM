@@ -87,8 +87,8 @@ Summarizes the modal parameters for longitudinal and lateral/directional flight 
 At this trim condition, all modes satisfy the evaluated Level 1 criteria, which confirms the dynamic stability for Category B flight phases without requiring stability augmentation.
 
 
-5. ### Nonlinear doublet response 
-It is presented a plotting menu which allows you to evaluate doublet responses across any of the five control inputs (perturbation parameters such as amplitude, pulse width, and start time of the doublet input can be configured in `doublet_response.py`): 
+#### 5. Nonlinear doublet response 
+A selection menu allows plotting the nonlinear time domain responses to doublet input on each control surface or symmetric engine throttle. Perturbation parameters such as amplitude, pulse width, and start time of the doublet input can be configured in `doublet_response.py`): 
 
 <p align="center">
   <img src="img/plot_menu.png" width="500">
