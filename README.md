@@ -60,7 +60,7 @@ At the desired trim velocity $V_a = 85\text{m/s}$, straight and level is maintai
   <img src="img/trim_tables.png" width="500">
 </p>
 
-3.	**Decoupled linearized state space matrices ($A, B$)** 
+#### 3. **Decoupled linearized state space matrices ($A, B$)** 
 
 Prints the linearized ($9 \times 9$) state matrix (reordered into decoupled longitudinal ($4 \times 4$) and lateral/directional ($5 \times 5$) submatrices) and ($9 \times 5$) control matrix via central finite differences. These matrices enable modal stability analysis and linear flight control system design.
 
@@ -70,7 +70,7 @@ Prints the linearized ($9 \times 9$) state matrix (reordered into decoupled long
 
 
 
-4. **Dynamic Stability & Flying Qualities Assessment**
+#### 4. **Dynamic Stability & Flying Qualities Assessment**
    
 Summarizes the modal parameters for longitudinal and lateral/directional flight modes and evaluates Level 1 compliance against **MIL-HDBK-1797A** for Class III, Category B[4].
 
