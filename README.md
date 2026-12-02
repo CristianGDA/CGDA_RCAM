@@ -6,7 +6,7 @@ Flight dynamics toolkit for the twin engine Research Civil Aircraft Model (RCAM)
 > **RCAM background:** The derivation of the 6DoF equations of motion with the reference frames, and RCAM physical, geometric and aerodynamic parameters is detailed in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) (in Spanish) of my thesis. The trim computation and numerical linearization algorithms (originally developed in MATLAB/Simulink) are documented in [Chapter 3](thesis_extract/chapter_3_trim_linearization.pdf) (in Spanish).
 
 > [!TIP]
-> If any linked PDF fails to preview or appears blank in GitHub's web viewer, download the file to open it locally.
+> If a PDF fails to load or appears blank in GitHub's web viewer, download the file to open it locally.
 
 ## OVERVIEW
 This program computes and evaluates the aircraft dynamics in a steady, straight and level flight condition through the following implementations:
@@ -123,7 +123,60 @@ Applying a $\pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynam
 --------------
 ## Code Validation
 
-To verify the fidelity of the nonlinear model, trim solver and numerical linearization, the decoupled state space matrices are validated against linear models presented in RCAM manual[2] Chapter 20, [(page 285–287)](references/validation_models.pdf).
+To validate the fidelity of the nonlinear model, trim solver and numerical linearization, the decoupled state space matrices are validated against linear models presented in RCAM manual[2] Chapter 20, [(page 285–287)](references/validation_models.pdf).
+
+The RCAM reference point from the manual requires te following:
+To reproduce the reference operating point of the RCAM manual, uncomment the following which is the CoG update and validation call in `RCAM_main.py`:
+
+```
+    # -----------------------------------------------------------------------------------------------------------------------------
+    # Uncomment to validate the linear model against RCAM linear model from documentation, Chapter. 20 (pp. 285-286)[2]
+    # Note: requires Va = 80 m/s in terminal and setting the following parameters (CoG position):
+    param_profile1.Xcg = 0.23*param_profile1.cbar
+    param_profile1.Zcg = 0.0
+    # -----------------------------------------------------------------------------------------------------------------------------
+```
+
+and
+
+```
+    # ------------------- Model validation ----------------
+    # Validate linearized model against RCAM Documentation, Chapter. 20 (pp. 285-286) [2]
+    validation_hdbk(A,B)
+    # -----------------------------------------------------
+```
+
+
+
+Parameters:
+- nominal mass: $m = 120{,}000\text{ kg}$
+- X position of the Center of Gravity in Fb: $X_{cg} = 0.23\bar{c}$
+- Y position of the Center of Gravity in Fb: $Y_{cg} = 0$
+- Z position of the Center of Gravity in Fb: $Z_{cg} = 0$
+
+Inputs:
+- **Desired trim velocity $V_a$:** `80 m/s` 
+- **Initial altitude $h$:** `1000 m`
+
+The following results are obtain:
+
+
+### Longitudinal State-Space Comparison ($A_{lg}, B_{lg}$)
+
+State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ | Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$ (reference groups symmetric throttle into $\delta_{TH}$).
+
+#### State Matrix ($A_{lg}$)
+
+| Computed (This Toolkit) | Reference (Magni et al. [2, p. 286]) |
+| :---: | :---: |
+| $\begin{bmatrix} -0.9825 & 0.0000 & -0.0007 & -0.0161 \\ 1.0000 & 0.0000 & 0.0000 & 0.0000 \\ -2.1823 & -9.8031 & -0.0325 & 0.0737 \\ 77.3574 & -0.2765 & -0.2263 & -0.6681 \end{bmatrix}$ | $\begin{bmatrix} -0.9825 & 0 & -0.0006 & -0.0161 \\ 1 & 0 & 0 & 0 \\ -2.1937 & -9.7758 & -0.0325 & 0.0743 \\ 77.3570 & -0.7675 & -0.2264 & -0.6684 \end{bmatrix}$ |
+
+#### Control Input Matrix ($B_{lg}$)
+
+| Computed (This Toolkit) | Reference (Magni et al. [2, p. 286]) |
+| :---: | :---: |
+| $\begin{bmatrix} -2.4379 & 0.2911 & 0.2911 \\ 0.0000 & 0.0000 & 0.0000 \\ 0.1828 & 9.8070 & 9.8070 \\ -6.4785 & 0.0000 & 0.0000 \end{bmatrix}$ | $\begin{bmatrix} -2.4379 & 0.2912 \\ 0 & 0 \\ 0.1837 & 9.8100 \\ -6.4785 & 0 \end{bmatrix}$ |
+
 
 
 ## REFERENCES
