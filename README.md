@@ -108,7 +108,7 @@ The following plot shows the response to a symmetric **$\pm 3^\circ$ engine thro
 Three subplots are presented:
 
 - **Top subplot (Control Input):** Compares the ideal doublet command (dashed) against the modeled engine doublet response (solid) implemented as a first order model (time constant, saturation and rate limits are defined in dataclass `rcam_parameters.py` )
-- **Middle subplot (Attitude & Incidence):** Compares angle of attack ($\alpha$) and pitch (attitude) angle ($\theta$) for the ideal vs modeled engine doublet response. This plot illustrates short period transient ($T \approx 5.45\text{ s}$) followed by the damped phugoid oscillation.
+- **Middle subplot (Attitude & Incidence):** Compares angle of attack ($\alpha$) and pitch (attitude) angle ($\theta$) for the ideal vs modeled engine doublet response. This plot illustrates short period transient ($T \approx 5.45\text{ s}$) followed by the phugoid oscillation.
 - **Bottom subplot (Airspeed & Altitude):** Shows the phugoid energy interchange (kinetic and potential) ($T \approx 55.85\text{ s}$) between airspeed ($V$) and altitude ($h$) 
 
 ##### Lateral-Directional Example: Rudder Doublet
