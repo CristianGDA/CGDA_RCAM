@@ -97,7 +97,7 @@ A selection menu allows plotting the nonlinear time domain responses to doublet 
   <img src="img/plot_menu.png" width="500">
 </p>
 
-##### Longitudinal Example: Engine Throttle Doublet
+##### * Longitudinal Example: Engine Throttle Doublet
 
 The following plot shows the response to a symmetric **$\pm 3^\circ$ engine throttle doublet** applied around the engine throttle trim value ($\delta_{th1,2} = 4.5651^\circ \pm 3^\circ$), starting at $t = 10\text{ s}$ with a $5\text{ s}$ pulse duration per half cycle ($10\text{–}15\text{ s}$ positive pulse, $15\text{–}20\text{ s}$ negative pulse):
 
@@ -111,7 +111,7 @@ Three subplots are presented:
 - **Middle subplot (Attitude & Incidence):** Compares angle of attack ($\alpha$) and pitch (attitude) angle ($\theta$) for the ideal vs modeled engine doublet response. This plot illustrates short period transient ($T \approx 5.45\text{ s}$) followed by the phugoid oscillation.
 - **Bottom subplot (Airspeed & Altitude):** Shows the phugoid energy interchange (kinetic and potential) ($T \approx 55.85\text{ s}$) between airspeed ($V$) and altitude ($h$) 
 
-##### Lateral-Directional Example: Rudder Doublet
+##### * Lateral-Directional Example: Rudder Doublet
 Applying a $\pm 3^\circ$ **rudder doublet** it excites the coupled yaw–roll dynamics, showing the **Dutch roll** oscillation and the stable spiral mode.
 
 <p align="center">
