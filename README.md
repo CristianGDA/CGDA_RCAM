@@ -259,7 +259,13 @@ $$
 
 ### State Matrix ($A_{lg}$)
 
-**Computed (This Toolkit)**
+<table>
+<tr>
+<th align="center">Computed (This Toolkit)</th>
+<th align="center">Reference (Magni et al. [2, p. 286])</th>
+</tr>
+<tr>
+<td>
 
 $$
 \begin{bmatrix}
@@ -270,7 +276,8 @@ $$
 \end{bmatrix}
 $$
 
-**Reference (Magni et al. [2, p. 286])**
+</td>
+<td>
 
 $$
 \begin{bmatrix}
@@ -281,9 +288,19 @@ $$
 \end{bmatrix}
 $$
 
+</td>
+</tr>
+</table>
+
 ### Control Input Matrix ($B_{lg}$)
 
-**Computed (This Toolkit)**
+<table>
+<tr>
+<th align="center">Computed (This Toolkit)</th>
+<th align="center">Reference (Magni et al. [2, p. 286])</th>
+</tr>
+<tr>
+<td>
 
 $$
 \begin{bmatrix}
@@ -294,7 +311,8 @@ $$
 \end{bmatrix}
 $$
 
-**Reference (Magni et al. [2, p. 286])**
+</td>
+<td>
 
 $$
 \begin{bmatrix}
@@ -304,6 +322,10 @@ $$
 -6.4785 & 0
 \end{bmatrix}
 $$
+
+</td>
+</tr>
+</table>
 
 -----------
 
