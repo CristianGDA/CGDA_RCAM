@@ -97,9 +97,9 @@ A selection menu allows plotting the nonlinear time domain responses to doublet 
   <img src="img/plot_menu.png" width="500">
 </p>
 
-##### * Longitudinal Example: Engine Throttle Doublet
+##### Longitudinal Example: Engine Throttle Doublet
 
-The following plot shows the response to a symmetric **$\pm 3^\circ$ engine throttle doublet** applied around the engine throttle trim value ($\delta_{th1,2} = 4.5651^\circ \pm 3^\circ$), starting at $t = 10\text{ s}$ with a $5\text{ s}$ pulse duration per half cycle ($10\text{–}15\text{ s}$ positive pulse, $15\text{–}20\text{ s}$ negative pulse):
+The following plot shows the response to a symmetric **$\pm 3^\circ$ engine throttle doublet** applied around the trim engine throttle value ($\delta_{th1,2} = 4.5651^\circ \pm 3^\circ$), starting at $t = 10\text{ s}$ with a $5\text{ s}$ pulse duration per half cycle ($10\text{–}15\text{ s}$ positive pulse, $15\text{–}20\text{ s}$ negative pulse):
 
 <p align="center">
   <img src="img/engine_doublet.png" width="600">
@@ -108,12 +108,11 @@ The following plot shows the response to a symmetric **$\pm 3^\circ$ engine thro
 Three subplots are presented:
 
 - **Top subplot (Control Input):** Compares the ideal doublet command (dashed) against the modeled engine doublet response (solid) implemented as a first order model (time constant, saturation and rate limits are defined in dataclass `rcam_parameters.py` )
-- **Middle subplot (Attitude & Incidence):** Compares angle of attack ($\alpha$) and pitch (attitude) angle ($\theta$) for the ideal vs modeled engine doublet response. This plot illustrates short period transient ($T \approx 5.45\text{ s}$) followed by the phugoid oscillation.
-- **Bottom subplot (Airspeed & Altitude):** Shows the phugoid energy interchange (kinetic and potential) ($T \approx 55.85\text{ s}$) between airspeed ($V$) and altitude ($h$) 
+- **Middle subplot (Attitude & Incidence):** Compares angle of attack ($\alpha$) and pitch attitude angle ($\theta$) for the ideal vs modeled engine doublet response. This plot illustrates short period transient followed by the phugoid oscillation.
+- **Bottom subplot (Airspeed & Altitude):** Shows the phugoid energy exchange (kinetic and potential) between airspeed ($V$) and altitude ($h$) 
 
-##### * Lateral-Directional Example: Rudder Doublet
-Applying a $\pm 3^\circ$ **rudder doublet** it excites the coupled yaw–roll dynamics, showing the **Dutch roll** oscillation and the stable spiral mode.
-
+##### Lateral/Directional Example: Rudder Doublet
+Applying a $\pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynamics, showing the **Dutch roll** oscillation and the spiral mode:
 <p align="center">
   <img src="img/rudder_doublet.png" width="600">
 </p>
