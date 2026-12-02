@@ -162,25 +162,9 @@ The following results are obtain:
 
 
 ----------------
-
 ### Longitudinal State-Space Comparison ($A_{lg}, B_{lg}$)
 
 State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ | Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$ (reference groups symmetric throttle into $\delta_{TH}$).
-
-| Computed (This Toolkit) | Reference (Magni et al. [2, p. 286]) |
-| :---: | :---: |
-| $A_{lg} = \begin{bmatrix} -0.9825 & 0.0000 & -0.0007 & -0.0161 \cr 1.0000 & 0.0000 & 0.0000 & 0.0000 \cr -2.1823 & -9.8031 & -0.0325 & 0.0737 \cr 77.3574 & -0.2765 & -0.2263 & -0.6681 \end{bmatrix}$ | $A_{lg} = \begin{bmatrix} -0.9825 & 0 & -0.0006 & -0.0161 \cr 1 & 0 & 0 & 0 \cr -2.1937 & -9.7758 & -0.0325 & 0.0743 \cr 77.3570 & -0.7675 & -0.2264 & -0.6684 \end{bmatrix}$ |
-| $B_{lg} = \begin{bmatrix} -2.4379 & 0.2911 & 0.2911 \cr 0.0000 & 0.0000 & 0.0000 \cr 0.1828 & 9.8070 & 9.8070 \cr -6.4785 & 0.0000 & 0.0000 \end{bmatrix}$ | $B_{lg} = \begin{bmatrix} -2.4379 & 0.2912 \cr 0 & 0 \cr 0.1837 & 9.8100 \cr -6.4785 & 0 \end{bmatrix}$ |
-
-### Lateral-Directional State-Space Comparison ($A_{lt}, B_{lt}$)
-
-State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ | Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$.
-
-| Computed (This Toolkit) | Reference (Magni et al. [2, p. 285]) |
-| :---: | :---: |
-| $A_{lt} = \begin{bmatrix} -1.2668 & 0.5499 & 0.0000 & 0.0000 & -0.0242 \cr 0.0522 & -0.5207 & 0.0000 & 0.0000 & 0.0045 \cr 1.0000 & 0.0282 & 0.0000 & 0.0000 & 0.0000 \cr 0.0000 & 1.0004 & 0.0000 & 0.0000 & 0.0000 \cr 2.2560 & -79.9682 & 9.8031 & 0.0000 & -0.1699 \end{bmatrix}$ | $A_{lt} = \begin{bmatrix} -1.2667 & 0.5498 & 0 & 0 & -0.0242 \cr 0.0522 & -0.5207 & 0 & 0 & 0.0045 \cr 1 & 0.0284 & 0 & 0 & 0 \cr 0 & 1.0004 & 0 & 0 & 0 \cr 2.2678 & -79.7679 & 9.7879 & 0 & -0.1699 \end{bmatrix}$ |
-| $B_{lt} = \begin{bmatrix} -0.8403 & 0.2904 \cr -0.0176 & -0.3325 \cr 0.0000 & 0.0000 \cr 0.0000 & 0.0000 \cr 0.0000 & 2.0384 \end{bmatrix}$ | $B_{lt} = \begin{bmatrix} -0.8402 & 0.2904 \cr -0.0176 & -0.3325 \cr 0 & 0 \cr 0 & 0 \cr 0 & 2.0384 \end{bmatrix}$ |
-
 
 $$
 \begin{array}{|c|c|}
@@ -220,7 +204,51 @@ B_{lg} = \begin{bmatrix}
 \end{array}
 $$
 
+### Lateral-Directional State-Space Comparison ($A_{lt}, B_{lt}$)
 
+State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ | Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$.
+
+$$
+\begin{array}{|c|c|}
+\hline
+\textbf{Computed (This Toolkit)} & \textbf{Reference (Magni et al. [2, p. 285])} \\
+\hline
+A_{lt} = \begin{bmatrix}
+-1.2668 & 0.5499 & 0.0000 & 0.0000 & -0.0242 \\
+0.0522 & -0.5207 & 0.0000 & 0.0000 & 0.0045 \\
+1.0000 & 0.0282 & 0.0000 & 0.0000 & 0.0000 \\
+0.0000 & 1.0004 & 0.0000 & 0.0000 & 0.0000 \\
+2.2560 & -79.9682 & 9.8031 & 0.0000 & -0.1699
+\end{bmatrix}
+&
+A_{lt} = \begin{bmatrix}
+-1.2667 & 0.5498 & 0 & 0 & -0.0242 \\
+0.0522 & -0.5207 & 0 & 0 & 0.0045 \\
+1 & 0.0284 & 0 & 0 & 0 \\
+0 & 1.0004 & 0 & 0 & 0 \\
+2.2678 & -79.7679 & 9.7879 & 0 & -0.1699
+\end{bmatrix}
+\\
+\hline
+B_{lt} = \begin{bmatrix}
+-0.8403 & 0.2904 \\
+-0.0176 & -0.3325 \\
+0.0000 & 0.0000 \\
+0.0000 & 0.0000 \\
+0.0000 & 2.0384
+\end{bmatrix}
+&
+B_{lt} = \begin{bmatrix}
+-0.8402 & 0.2904 \\
+-0.0176 & -0.3325 \\
+0 & 0 \\
+0 & 0 \\
+0 & 2.0384
+\end{bmatrix}
+\\
+\hline
+\end{array}
+$$
 ---------------
 
 
