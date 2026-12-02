@@ -194,25 +194,61 @@ $$ | $\begin{bmatrix} -0.9825 & 0 & -0.0006 & -0.0161 \\ 1 & 0 & 0 & 0 \\ -2.193
 | :---: | :---: |
 | $\begin{bmatrix} -2.4379 & 0.2911 & 0.2911 \\ 0.0000 & 0.0000 & 0.0000 \\ 0.1828 & 9.8070 & 9.8070 \\ -6.4785 & 0.0000 & 0.0000 \end{bmatrix}$ | $\begin{bmatrix} -2.4379 & 0.2912 \\ 0 & 0 \\ 0.1837 & 9.8100 \\ -6.4785 & 0 \end{bmatrix}$ |
 
+### Longitudinal State-Space Comparison ($A_{lg}, B_{lg}$)
+
+State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ | Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$ (reference groups symmetric throttle into $\delta_{TH}$).
+
+#### State Matrix ($A_{lg}$)
 
 $$
-A_{lg}^{\text{computed}} =
+\begin{array}{|c|c|}
+\hline
+\textbf{Computed (This Toolkit)} & \textbf{Reference (Magni et al. [2, p. 286])} \\
+\hline
+\\[-8pt]
 \begin{bmatrix}
 -0.9825 & 0.0000 & -0.0007 & -0.0161 \\
 1.0000 & 0.0000 & 0.0000 & 0.0000 \\
 -2.1823 & -9.8031 & -0.0325 & 0.0737 \\
 77.3574 & -0.2765 & -0.2263 & -0.6681
 \end{bmatrix}
-\qquad
-A_{lg}^{\text{ref}} =
+&
 \begin{bmatrix}
 -0.9825 & 0 & -0.0006 & -0.0161 \\
 1 & 0 & 0 & 0 \\
 -2.1937 & -9.7758 & -0.0325 & 0.0743 \\
 77.3570 & -0.7675 & -0.2264 & -0.6684
 \end{bmatrix}
+\\[28pt]
+\hline
+\end{array}
 $$
 
+#### Control Input Matrix ($B_{lg}$)
+
+$$
+\begin{array}{|c|c|}
+\hline
+\textbf{Computed (This Toolkit)} & \textbf{Reference (Magni et al. [2, p. 286])} \\
+\hline
+\\[-8pt]
+\begin{bmatrix}
+-2.4379 & 0.2911 & 0.2911 \\
+0.0000 & 0.0000 & 0.0000 \\
+0.1828 & 9.8070 & 9.8070 \\
+-6.4785 & 0.0000 & 0.0000
+\end{bmatrix}
+&
+\begin{bmatrix}
+-2.4379 & 0.2912 \\
+0 & 0 \\
+0.1837 & 9.8100 \\
+-6.4785 & 0
+\end{bmatrix}
+\\[28pt]
+\hline
+\end{array}
+$$
 
 
 
