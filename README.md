@@ -99,7 +99,7 @@ A selection menu allows plotting the nonlinear time domain responses to doublet 
 
 ##### Longitudinal Example: Engine Throttle Doublet
 
-The following plot shows the response to a symmetric **$\pm 3^\circ$ engine throttle doublet** applied around the engine throttle trim value ($\delta_{th1,2} = 4.5651^\circ \pm 3^\circ$), starting at $t = 10\text{ s}$ with a $5\text{ s}$ pulse duration per half-cycle ($10\text{–}15\text{ s}$ positive pulse, $15\text{–}20\text{ s}$ negative pulse):
+The following plot shows the response to a symmetric **$\pm 3^\circ$ engine throttle doublet** applied around the engine throttle trim value ($\delta_{th1,2} = 4.5651^\circ \pm 3^\circ$), starting at $t = 10\text{ s}$ with a $5\text{ s}$ pulse duration per half cycle ($10\text{–}15\text{ s}$ positive pulse, $15\text{–}20\text{ s}$ negative pulse):
 
 <p align="center">
   <img src="img/engine_doublet.png" width="600">
