@@ -230,9 +230,6 @@ A_{lt} = \begin{bmatrix}
 2.2678 & -79.7679 & 9.7879 & 0 & -0.1699
 \end{bmatrix}
 \\
-
-----------
-
 \hline
 B_{lt} = \begin{bmatrix}
 -0.8403 & 0.2904 \\
