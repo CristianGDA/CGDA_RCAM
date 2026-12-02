@@ -160,12 +160,9 @@ Inputs:
 
 The following results are obtain:
 
-
-----------------
-
 ### Longitudinal State-Space Comparison ($A_{lg}, B_{lg}$)
 
-State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ | Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$ (reference groups symmetric throttle into $\delta_{TH}$).
+State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ | Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$.
 
 $$
 \begin{array}{|c|c|}
@@ -195,10 +192,10 @@ B_{lg} = \begin{bmatrix}
 \end{bmatrix}
 &
 B_{lg} = \begin{bmatrix}
--2.4379 & 0.2912 \\
-0 & 0 \\
-0.1837 & 9.8100 \\
--6.4785 & 0
+-2.4379 & 0.2912 & 0.2911  \\
+0 & 0 & 0 \\
+0.1837 & 9.8100 & 9.8070 \\
+-6.4785 & 0 & 0
 \end{bmatrix}
 \\
 \hline
