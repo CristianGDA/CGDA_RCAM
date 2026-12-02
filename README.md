@@ -117,6 +117,11 @@ Applying a $\pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynam
   <img src="img/rudder_doublet.png" width="600">
 </p>
 
+--------------
+## Code Validation
+
+To verify the fidelity of the nonlinear model, trim solver and numerical linearization, the decoupled state space matrices are validated against linear models presented in RCAM manual[2] Chapter 20, (pp. 285–286)
+
 
 ## REFERENCES
 [1] P.F. Lambrechts et al. Robust flight control design challenge problem formulation and manual: the research civil aircraft (RCAM). Technical Publication TP-088-3, Group for aeronautical research and technology in Europe GARTEUR-FM(AG08), 1995.
