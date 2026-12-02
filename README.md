@@ -223,6 +223,30 @@ $$
 
 ------------
 
+### Longitudinal State-Space Comparison ($A_{lg}, B_{lg}$)
+
+#### State Matrix ($A_{lg}$)
+
+| **Computed** | $q$ | $\theta$ | $u$ | $w$ | **Reference [2]** | $q$ | $\theta$ | $u$ | $w$ |
+| :--- | :---: | :---: | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
+| **$\dot{q}$** | -0.9825 | 0.0 | -0.0007 | -0.0161 | **$\dot{q}$** | -0.9825 | 0 | -0.0006 | -0.0161 |
+| **$\dot{\theta}$** | 1.0000 | 0.0 | 0.0 | 0.0 | **$\dot{\theta}$** | 1 | 0 | 0 | 0 |
+| **$\dot{u}$** | -2.1823 | -9.8031 | -0.0325 | 0.0737 | **$\dot{u}$** | -2.1937 | -9.7758 | -0.0325 | 0.0743 |
+| **$\dot{w}$** | 77.3574 | -0.2765 | -0.2263 | -0.6681 | **$\dot{w}$** | 77.3570 | -0.7675 | -0.2264 | -0.6684 |
+
+#### Control Input Matrix ($B_{lg}$)
+
+| **Computed** | $\delta_e$ | $\delta_{th1}$ | $\delta_{th2}$ | **Reference [2]** | $\delta_e$ | $\delta_{TH}$ |
+| :--- | :---: | :---: | :---: | :--- | :---: | :---: |
+| **$\dot{q}$** | -2.4379 | 0.2911 | 0.2911 | **$\dot{q}$** | -2.4379 | 0.2912 |
+| **$\dot{\theta}$** | 0.0 | 0.0 | 0.0 | **$\dot{\theta}$** | 0 | 0 |
+| **$\dot{u}$** | 0.1828 | 9.8070 | 9.8070 | **$\dot{u}$** | 0.1837 | 9.8100 |
+| **$\dot{w}$** | -6.4785 | 0.0 | 0.0 | **$\dot{w}$** | -6
+
+
+
+----------
+
 
 ## REFERENCES
 [1] P.F. Lambrechts et al. Robust flight control design challenge problem formulation and manual: the research civil aircraft (RCAM). Technical Publication TP-088-3, Group for aeronautical research and technology in Europe GARTEUR-FM(AG08), 1995.
