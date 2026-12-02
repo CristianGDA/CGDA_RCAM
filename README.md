@@ -120,7 +120,7 @@ Applying a $\pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynam
 --------------
 ## Code Validation
 
-To verify the fidelity of the nonlinear model, trim solver and numerical linearization, the decoupled state space matrices are validated against linear models presented in RCAM manual[2] Chapter 20, [(page 285–287)](references/validation_models.pdf)
+To verify the fidelity of the nonlinear model, trim solver and numerical linearization, the decoupled state space matrices are validated against linear models presented in RCAM manual[2] Chapter 20, [(page 285–287)](references/validation_models.pdf) (if PDF appears in blank, download it to visualize)
 
 
 ## REFERENCES
