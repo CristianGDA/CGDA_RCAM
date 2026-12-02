@@ -5,6 +5,9 @@ Flight dynamics toolkit for the twin engine Research Civil Aircraft Model (RCAM)
 > [!TIP]
 > **RCAM background:** The derivation of the 6DoF equations of motion with the reference frames, and RCAM physical, geometric and aerodynamic parameters is detailed in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) (in Spanish) of my thesis. The trim computation and numerical linearization algorithms (originally developed in MATLAB/Simulink) are documented in [Chapter 3](thesis_extract/chapter_3_trim_linearization.pdf) (in Spanish).
 
+> [!TIP]
+> If any linked PDF fails to preview or appears blank in GitHub's web viewer, download the file to open it locally.
+
 ## OVERVIEW
 This program computes and evaluates the aircraft dynamics in a steady, straight and level flight condition through the following implementations:
 
