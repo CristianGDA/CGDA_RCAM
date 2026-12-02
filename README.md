@@ -253,8 +253,8 @@ $$
 State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ | Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$.
 
 $$
-\begin{array}{lcl}
-\text{Computed (This Toolkit)} & \qquad & \text{Reference (Magni et al. [2, p. 285])} \\[8pt]
+\begin{array}{ll}
+\text{Computed (This Toolkit)} & \text{Reference (Magni et al. [2, p. 285])} \\[8pt]
 A_{lt} = \begin{bmatrix}
 -1.2668 & 0.5499 & 0.0000 & 0.0000 & -0.0242 \\
 0.0522 & -0.5207 & 0.0000 & 0.0000 & 0.0045 \\
@@ -262,7 +262,7 @@ A_{lt} = \begin{bmatrix}
 0.0000 & 1.0004 & 0.0000 & 0.0000 & 0.0000 \\
 2.2560 & -79.9682 & 9.8031 & 0.0000 & -0.1699
 \end{bmatrix}
-& &
+&
 A_{lt} = \begin{bmatrix}
 -1.2667 & 0.5498 & 0 & 0 & -0.0242 \\
 0.0522 & -0.5207 & 0 & 0 & 0.0045 \\
@@ -278,7 +278,7 @@ B_{lt} = \begin{bmatrix}
 0.0000 & 0.0000 \\
 0.0000 & 2.0384
 \end{bmatrix}
-& &
+&
 B_{lt} = \begin{bmatrix}
 -0.8402 & 0.2904 \\
 -0.0176 & -0.3325 \\
