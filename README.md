@@ -169,20 +169,7 @@ State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ | Control vector: $u_{lg} = [\de
 
 | Computed (This Toolkit) | Reference (Magni et al. [2, p. 286]) |
 | :---: | :---: |
-| $\begin{bmatrix} -0.9825 & 0.0000 & -0.0007 & -0.0161 \\ 1.0000 & 0.0000 & 0.0000 & 0.0000 \\ -2.1823 & -9.8031 & -0.0325 & 0.0737 \\ 77.3574 & -0.2765 & -0.2263 & -0.6681 \end{bmatrix}$ | $\begin{bmatrix} -0.9825 & 0 & -0.0006 & -0.0161 \\ 1 & 0 & 0 & 0 \\ -2.1937 & -9.7758 & -0.0325 & 0.0743 \\ 77.3570 & -0.7675 & -0.2264 & -0.6684 \end{bmatrix}$ |
-
-#### Control Input Matrix ($B_{lg}$)
-
-| Computed (This Toolkit) | Reference (Magni et al. [2, p. 286]) |
-| :---: | :---: |
-| $\begin{bmatrix} -2.4379 & 0.2911 & 0.2911 \\ 0.0000 & 0.0000 & 0.0000 \\ 0.1828 & 9.8070 & 9.8070 \\ -6.4785 & 0.0000 & 0.0000 \end{bmatrix}$ | $\begin{bmatrix} -2.4379 & 0.2912 \\ 0 & 0 \\ 0.1837 & 9.8100 \\ -6.4785 & 0 \end{bmatrix}$ |
-
-
-
-
-
-#### State Matrix ($A_{lg}$)
-
+| 
 $$
 A_{lg}^{\text{computed}} =
 \begin{bmatrix}
@@ -199,178 +186,21 @@ A_{lg}^{\text{ref}} =
 -2.1937 & -9.7758 & -0.0325 & 0.0743 \\
 77.3570 & -0.7675 & -0.2264 & -0.6684
 \end{bmatrix}
-$$
-
-
-
-
-
-### Longitudinal State-Space Comparison ($A_{lg}, B_{lg}$)
-
-State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ | Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$ (reference groups symmetric throttle into $\delta_{TH}$).
-
-#### State Matrix ($A_{lg}$)
-
-<table>
-  <thead>
-    <tr>
-      <th align="center">Computed (This Toolkit)</th>
-      <th align="center">Reference (Magni et al. [2, p. 286])</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-
-$$
-\begin{bmatrix}
--0.9825 & 0.0000 & -0.0007 & -0.0161 \\
-1.0000 & 0.0000 & 0.0000 & 0.0000 \\
--2.1823 & -9.8031 & -0.0325 & 0.0737 \\
-77.3574 & -0.2765 & -0.2263 & -0.6681
-\end{bmatrix}
-$$
-
-      </td>
-      <td align="center">
-
-$$
-\begin{bmatrix}
--0.9825 & 0 & -0.0006 & -0.0161 \\
-1 & 0 & 0 & 0 \\
--2.1937 & -9.7758 & -0.0325 & 0.0743 \\
-77.3570 & -0.7675 & -0.2264 & -0.6684
-\end{bmatrix}
-$$
-
-      </td>
-    </tr>
-  </tbody>
-</table>
+$$ | $\begin{bmatrix} -0.9825 & 0 & -0.0006 & -0.0161 \\ 1 & 0 & 0 & 0 \\ -2.1937 & -9.7758 & -0.0325 & 0.0743 \\ 77.3570 & -0.7675 & -0.2264 & -0.6684 \end{bmatrix}$ |
 
 #### Control Input Matrix ($B_{lg}$)
 
-<table>
-  <thead>
-    <tr>
-      <th align="center">Computed (This Toolkit)</th>
-      <th align="center">Reference (Magni et al. [2, p. 286])</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
+| Computed (This Toolkit) | Reference (Magni et al. [2, p. 286]) |
+| :---: | :---: |
+| $\begin{bmatrix} -2.4379 & 0.2911 & 0.2911 \\ 0.0000 & 0.0000 & 0.0000 \\ 0.1828 & 9.8070 & 9.8070 \\ -6.4785 & 0.0000 & 0.0000 \end{bmatrix}$ | $\begin{bmatrix} -2.4379 & 0.2912 \\ 0 & 0 \\ 0.1837 & 9.8100 \\ -6.4785 & 0 \end{bmatrix}$ |
 
-$$
-\begin{bmatrix}
--2.4379 & 0.2911 & 0.2911 \\
-0.0000 & 0.0000 & 0.0000 \\
-0.1828 & 9.8070 & 9.8070 \\
--6.4785 & 0.0000 & 0.0000
-\end{bmatrix}
-$$
 
-      </td>
-      <td align="center">
 
-$$
-\begin{bmatrix}
--2.4379 & 0.2912 \\
-0 & 0 \\
-0.1837 & 9.8100 \\
--6.4785 & 0
-\end{bmatrix}
-$$
 
-      </td>
-    </tr>
-  </tbody>
-</table>
-Lateral-Directional State-Space Comparison ($A_{lt}, B_{lt}$)Markdown### Lateral-Directional State-Space Comparison ($A_{lt}, B_{lt}$)
 
-State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ | Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$.
+#### State Matrix ($A_{lg}$)
 
-#### State Matrix ($A_{lt}$)
 
-<table>
-  <thead>
-    <tr>
-      <th align="center">Computed (This Toolkit)</th>
-      <th align="center">Reference (Magni et al. [2, p. 285])</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-
-$$
-\begin{bmatrix}
--1.2668 & 0.5499 & 0.0000 & 0.0000 & -0.0242 \\
-0.0522 & -0.5207 & 0.0000 & 0.0000 & 0.0045 \\
-1.0000 & 0.0282 & 0.0000 & 0.0000 & 0.0000 \\
-0.0000 & 1.0004 & 0.0000 & 0.0000 & 0.0000 \\
-2.2560 & -79.9682 & 9.8031 & 0.0000 & -0.1699
-\end{bmatrix}
-$$
-
-      </td>
-      <td align="center">
-
-$$
-\begin{bmatrix}
--1.2667 & 0.5498 & 0 & 0 & -0.0242 \\
-0.0522 & -0.5207 & 0 & 0 & 0.0045 \\
-1 & 0.0284 & 0 & 0 & 0 \\
-0 & 1.0004 & 0 & 0 & 0 \\
-2.2678 & -79.7679 & 9.7879 & 0 & -0.1699
-\end{bmatrix}
-$$
-
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-#### Control Input Matrix ($B_{lt}$)
-
-<table>
-  <thead>
-    <tr>
-      <th align="center">Computed (This Toolkit)</th>
-      <th align="center">Reference (Magni et al. [2, p. 285])</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-
-$$
-\begin{bmatrix}
--0.8403 & 0.2904 \\
--0.0176 & -0.3325 \\
-0.0000 & 0.0000 \\
-0.0000 & 0.0000 \\
-0.0000 & 2.0384
-\end{bmatrix}
-$$
-
-      </td>
-      <td align="center">
-
-$$
-\begin{bmatrix}
--0.8402 & 0.2904 \\
--0.0176 & -0.3325 \\
-0 & 0 \\
-0 & 0 \\
-0 & 2.0384
-\end{bmatrix}
-$$
-
-      </td>
-    </tr>
-  </tbody>
-</table>
 
 
 
