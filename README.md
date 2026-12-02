@@ -24,7 +24,7 @@ Running "RCAM_main.py", the terminal will require two input to define the steady
 
 **Initial altitude $h$:** Sets as initial altitude reference for time domain responses. From GARTEUR RCAM specification[1, 2], air density is assumed constant at standard sea level conditions ($\rho = 1.225\text{ kg/m}^3$) regardless of altitude.
 
-> [!NOTE]
+> [!TIP]
 > **Aircraft configuration:** Mass, inertia tensor, center of gravity position, geometric properties and others can be modified in `rcam_parameters.py` or reassigned on the parameter dataclass instance in `RCAM_main.py`. The complete parameter tables, ranges and limits of the RCAM are presented in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) of my thesis.
 
 The following nominal flight condition inputs are used for the results: 
@@ -88,14 +88,18 @@ At this trim condition, all modes satisfy the evaluated Level 1 criteria, which 
 
 
 #### 5. Nonlinear doublet response 
-A selection menu allows plotting the nonlinear time domain responses to doublet input on each control surface or symmetric engine throttle. Perturbation parameters such as amplitude, pulse width, and start time of the doublet input can be configured in `doublet_response.py`): 
+A selection menu allows plotting the nonlinear time domain responses to doublet input on each control surface or symmetric engine throttle. 
+
+> [!TIP]
+> Perturbation parameters such as amplitude, pulse width, and start time of the doublet input can be configured in `doublet_response.py`): 
 
 <p align="center">
   <img src="img/plot_menu.png" width="500">
 </p>
 
+##### Longitudinal Example: Engine Throttle Doublet
 
-In this example, it is presented the response to a symmetric **$\pm 3^\circ$ engine throttle doublet** applied around the equilibrium throttle setting ($\delta_{th1,2} = 4.5651^\circ \pm 3^\circ$), starting at $t = 10\text{ s}$ with a $5\text{ s}$ pulse duration per half-cycle ($10\text{–}15\text{ s}$ positive pulse, $15\text{–}20\text{ s}$ negative pulse):
+The following plot shows the response to a symmetric **$\pm 3^\circ$ engine throttle doublet** applied around the engine throttle trim value ($\delta_{th1,2} = 4.5651^\circ \pm 3^\circ$), starting at $t = 10\text{ s}$ with a $5\text{ s}$ pulse duration per half-cycle ($10\text{–}15\text{ s}$ positive pulse, $15\text{–}20\text{ s}$ negative pulse):
 
 <p align="center">
   <img src="img/engine_doublet.png" width="600">
@@ -103,11 +107,12 @@ In this example, it is presented the response to a symmetric **$\pm 3^\circ$ eng
 
 Three subplots are presented:
 
-- **Top subplot (Control Input):** Compares the ideal doublet command (dashed) against the actual actuator engine response (solid) which was modeled with first order equation with a time constant of ($\tau_{eng} = 1.5\text{ s}$), rate limits ($\pm 1.6^\circ/\text{s}$), and position limits ($[0.5^\circ, 10.0^\circ]$), operating within the unsaturated range ($1.70^\circ\text{–}7.70^\circ$).
-- **Middle subplot (Attitude & Incidence):** Compares angle of attack ($\alpha$) and pitch angle ($\theta$) for the ideal vs. actuator model, illustrating the fast Short Period transient ($T \approx 3.8\text{ s}$) and the lightly damped Phugoid oscillation.
-- **Bottom subplot (Airspeed & Altitude):** Shows the slow Phugoid energy exchange ($T \approx 46.6\text{ s}$) between airspeed ($V$) and altitude ($h$).
+- **Top subplot (Control Input):** Compares the ideal doublet command (dashed) against the modeled engine doublet response (solid) implemented as a first order model (time constant, saturation and rate limits are defined in dataclass `rcam_parameters.py` )
+- **Middle subplot (Attitude & Incidence):** Compares angle of attack ($\alpha$) and pitch (attitude) angle ($\theta$) for the ideal vs modeled engine doublet response. This plot illustrates short period transient ($T \approx 5.45\text{ s}$) followed by the damped phugoid oscillation.
+- **Bottom subplot (Airspeed & Altitude):** Shows the phugoid energy interchange (kinetic and potential) ($T \approx 55.85\text{ s}$) between airspeed ($V$) and altitude ($h$) 
 
-Another interesting plot is the rudder doublet commanded and actuated response, which it is possible to visualize coupling between yaw and roll visualizing dutch roll mode and spiral.
+##### Lateral-Directional Example: Rudder Doublet
+Applying a $\pm 3^\circ$ **rudder doublet** it excites the coupled yaw–roll dynamics, showing the **Dutch roll** oscillation and the stable spiral mode.
 
 <p align="center">
   <img src="img/rudder_doublet.png" width="600">
