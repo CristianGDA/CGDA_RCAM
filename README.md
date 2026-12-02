@@ -179,6 +179,38 @@ State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ | Control vector: $u_{lg} = [\de
 
 
 
+
+
+#### State Matrix ($A_{lg}$)
+
+$$
+A_{lg}^{\text{computed}} =
+\begin{bmatrix}
+-0.9825 & 0.0000 & -0.0007 & -0.0161 \\
+1.0000 & 0.0000 & 0.0000 & 0.0000 \\
+-2.1823 & -9.8031 & -0.0325 & 0.0737 \\
+77.3574 & -0.2765 & -0.2263 & -0.6681
+\end{bmatrix}
+\qquad
+A_{lg}^{\text{ref}} =
+\begin{bmatrix}
+-0.9825 & 0 & -0.0006 & -0.0161 \\
+1 & 0 & 0 & 0 \\
+-2.1937 & -9.7758 & -0.0325 & 0.0743 \\
+77.3570 & -0.7675 & -0.2264 & -0.6684
+\end{bmatrix}
+$$
+
+
+
+
+
+
+
+
+
+
+
 ## REFERENCES
 [1] P.F. Lambrechts et al. Robust flight control design challenge problem formulation and manual: the research civil aircraft (RCAM). Technical Publication TP-088-3, Group for aeronautical research and technology in Europe GARTEUR-FM(AG08), 1995.
 
