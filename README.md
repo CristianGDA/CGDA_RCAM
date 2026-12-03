@@ -131,7 +131,7 @@ The reference flight condition is defined by the following aircraft configuratio
 | Parameter | Value |
 | :--- | :--- |
 | mass ($m$) | $120{,}000\text{ kg}$ |
-| Center of gravity in $\mathcal{F}_b$ | $X_{cg} = 0.23\bar{c}, \ Y_{cg} = 0, \ Z_{cg} = 0$ |
+| Center of gravity position in $\mathcal{F}_b$ | $X_{cg} = 0.23\bar{c}, \ Y_{cg} = 0, \ Z_{cg} = 0$ |
 
 | Input | Value |
 | :--- | :--- |
