@@ -132,6 +132,7 @@ The reference flight condition is defined by the following aircraft configuratio
 | :--- | :--- |
 | mass ($m$) | $120{,}000\text{ kg}$ |
 | Center of gravity in $\mathcal{F}_b$ | $X_{cg} = 0.23\bar{c}, \ Y_{cg} = 0, \ Z_{cg} = 0$ |
+| :--- | :--- |
 | Trim velocity ($V_a$) | `80 m/s` |
 | Initial altitude ($h$) | `1000 m` |
 
@@ -157,18 +158,6 @@ Second part of code after flying qualities tables section:
     validation_hdbk(A,B)
     # -----------------------------------------------------
 ```
-
-
-
-Parameters:
-- nominal mass: $m = 120{,}000\text{ kg}$
-- X position of the Center of Gravity in Fb: $X_{cg} = 0.23\bar{c}$
-- Y position of the Center of Gravity in Fb: $Y_{cg} = 0$
-- Z position of the Center of Gravity in Fb: $Z_{cg} = 0$
-
-Inputs:
-- **Desired trim velocity $V_a$:** `80 m/s` 
-- **Initial altitude $h$:** `1000 m`
 
 The following results are obtain:
 
