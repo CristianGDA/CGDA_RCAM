@@ -132,9 +132,11 @@ The reference flight condition is defined by the following aircraft configuratio
 | :--- | :--- |
 | mass ($m$) | $120{,}000\text{ kg}$ |
 | Center of gravity in $\mathcal{F}_b$ | $X_{cg} = 0.23\bar{c}, \ Y_{cg} = 0, \ Z_{cg} = 0$ |
+
+| Input | Value |
 | :--- | :--- |
-| Trim velocity ($V_a$) | `80 m/s` |
-| Initial altitude ($h$) | `1000 m` |
+| Trim velocity ($V_a$) | $80 m/s$ |
+| Initial altitude ($h$) | $1000 m$ |
 
 To obtain these matrices it is possible to rewrite manually the aircraft parameters (CoG, mass) inside of `rcam_parameters` dataclass or the other way is using OOP properties and update in `RCAM_main.py` using dot notation, then enter the trim velocity and altitude when they are requested in terminal:
 
