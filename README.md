@@ -123,25 +123,37 @@ Applying a $\pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynam
 --------------
 ## Code Validation
 
-To validate the fidelity of the nonlinear model, trim solver and numerical linearization, the decoupled state space matrices are validated against linear models presented in RCAM manual[2] Chapter 20, [(page 285–287)](references/validation_models.pdf).
+To validate the nonlinear 6DOF model, trim solver, and numerical linearization, the decoupled state space matrices are compared against the linear models published in the RCAM reference documentation [2, chapter 20] [(page 285–287)](references/validation_models.pdf).
 
-The RCAM reference point from the manual requires te following:
-To reproduce the reference operating point of the RCAM manual, uncomment the following which is the CoG update and validation call in `RCAM_main.py`:
+### Validation configuration
+The reference flight condition is defined by the following aircraft configuration and trim inputs:
 
-```
+| Parameter | Value |
+| :--- | :--- |
+| mass ($m$) | $120{,}000\text{ kg}$ |
+| Center of gravity in $\mathcal{F}_b$ | $X_{cg} = 0.23\bar{c},\; Y_{cg} = 0,\; Z_{cg} = 0$ |
+| Trim velocity ($V_a$) | `80 m/s` |
+| Initial altitude ($h$) | `1000 m` |
+
+To obtain these matrices it is possible to rewrite manually the aircraft parameters (CoG, mass) inside of `rcam_parameters` dataclass or the other way is using OOP properties and update in `RCAM_main.py` using dot notation, then enter the trim velocity and altitude when they are requested in terminal:
+
+Following dot notation method and set the first uncommented code after instantiation
+
+```python
     # -----------------------------------------------------------------------------------------------------------------------------
-    # Uncomment to validate the linear model against RCAM linear model from documentation, Chapter. 20 (pp. 285-286)[2]
-    # Note: requires Va = 80 m/s in terminal and setting the following parameters (CoG position):
+    # Uncomment to validate the linear model against RCAM linear model from RCAM reference documentation [2], Chapter.20 (pp. 285-286)
+    # Position of the Center of Gravity (stablished by documentation)
     param_profile1.Xcg = 0.23*param_profile1.cbar
+    param_profile1.Ycg = 0.0
     param_profile1.Zcg = 0.0
     # -----------------------------------------------------------------------------------------------------------------------------
 ```
 
-and
+Second part of code after flying qualities tables section:
 
-```
+```python
     # ------------------- Model validation ----------------
-    # Validate linearized model against RCAM Documentation, Chapter. 20 (pp. 285-286) [2]
+    # Print decoupled matrices reordered to the RCAM reference documentation [2], Chapter.20 (pp. 285-286)
     validation_hdbk(A,B)
     # -----------------------------------------------------
 ```
