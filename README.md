@@ -209,7 +209,7 @@ State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ | Control vector: $u_{lt} =
 $$
 \begin{array}{|c|c|}
 \hline
-\textbf{Computed (This Toolkit)} & \textbf{Reference (Magni et al. [2, p. 285])} \\
+\textbf{Computed [Chapter 3](thesis_extract/chapter_3_trim_linearization.pdf) } & \textbf{Reference (Magni et al. [2, p. 285])} \\
 \hline
 A_{lt} = \begin{bmatrix}
 -1.2668 & 0.5499 & 0 & 0 & -0.0242 \\
