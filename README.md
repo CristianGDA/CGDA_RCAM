@@ -167,7 +167,7 @@ State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ | Control vector: $u_{lg} = [\de
 $$
 \begin{array}{|c|c|}
 \hline
-\textbf{Computed (This Toolkit)} & \textbf{Reference (Magni et al. [2, p. 286])} \\
+\textbf{Computed (this work)} & \textbf{Reference (Magni et al. [2, p. 286])} \\
 \hline
 A_{lg} = \begin{bmatrix}
 -0.9825 & 0 & -0.0007 & -0.0161 \\
@@ -209,7 +209,7 @@ State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ | Control vector: $u_{lt} =
 $$
 \begin{array}{|c|c|}
 \hline
-\textbf{Computed ([Chapter 3](thesis_extract/chapter_3_trim_linearization.pdf)) } & \textbf{Reference (Magni et al. [2, p. 285])} \\
+\textbf{Computed (this work) } & \textbf{Reference (Magni et al. [2, p. 285])} \\
 \hline
 A_{lt} = \begin{bmatrix}
 -1.2668 & 0.5499 & 0 & 0 & -0.0242 \\
