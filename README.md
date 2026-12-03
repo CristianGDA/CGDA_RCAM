@@ -248,7 +248,95 @@ B_{lt} = \begin{bmatrix}
 \end{array}
 $$
 
+-------------------------
+-------------------------
+---------------------
 
+$$
+\begin{array}{|c|c|}
+\hline
+\textbf{Computed (This Toolkit)} & \textbf{Reference (Magni et al. [2, p. 286])} \\
+\hline
+A_{lg} = \left[\begin{array}{cccc}
+-0.9825 & 0 & -0.0007 & -0.0161 \\
+1 & 0 & 0 & 0 \\
+-2.1823 & -9.8031 & -0.0325 & 0.0737 \\
+77.3574 & -0.2765 & -0.2263 & -0.6681
+\end{array}\right]
+&
+A_{lg} = \left[\begin{array}{cccc}
+-0.9825 & 0 & -0.0006 & -0.0161 \\
+1 & 0 & 0 & 0 \\
+-2.1937 & -9.7758 & -0.0325 & 0.0743 \\
+77.3570 & -0.7675 & -0.2264 & -0.6684
+\end{array}\right]
+\\
+\hline
+B_{lg} = \left[\begin{array}{ccc}
+-2.4379 & 0.2911 & 0.2911 \\
+0 & 0 & 0 \\
+0.1828 & 9.8070 & 9.8070 \\
+-6.4785 & 0 & 0
+\end{array}\right]
+&
+B_{lg} = \left[\begin{array}{cc}
+-2.4379 & 0.2912 \\
+0 & 0 \\
+0.1837 & 9.8100 \\
+-6.4785 & 0
+\end{array}\right]
+\\
+\hline
+\end{array}
+$$
+
+### Lateral-Directional State-Space Comparison ($A_{lt}, B_{lt}$)
+
+State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ | Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$.
+
+$$
+\begin{array}{|c|c|}
+\hline
+\textbf{Computed (This Toolkit)} & \textbf{Reference (Magni et al. [2, p. 285])} \\
+\hline
+A_{lt} = \left[\begin{array}{ccccc}
+-1.2668 & 0.5499 & 0 & 0 & -0.0242 \\
+0.0522 & -0.5207 & 0 & 0 & 0.0045 \\
+1 & 0.0282 & 0 & 0 & 0 \\
+0 & 1.0004 & 0 & 0 & 0 \\
+2.2560 & -79.9682 & 9.8031 & 0 & -0.1699
+\end{array}\right]
+&
+A_{lt} = \left[\begin{array}{ccccc}
+-1.2667 & 0.5498 & 0 & 0 & -0.0242 \\
+0.0522 & -0.5207 & 0 & 0 & 0.0045 \\
+1 & 0.0284 & 0 & 0 & 0 \\
+0 & 1.0004 & 0 & 0 & 0 \\
+2.2678 & -79.7679 & 9.7879 & 0 & -0.1699
+\end{array}\right]
+\\
+\hline
+B_{lt} = \left[\begin{array}{cc}
+-0.8403 & 0.2904 \\
+-0.0176 & -0.3325 \\
+0 & 0 \\
+0 & 0 \\
+0 & 2.0384
+\end{array}\right]
+&
+B_{lt} = \left[\begin{array}{cc}
+-0.8402 & 0.2904 \\
+-0.0176 & -0.3325 \\
+0 & 0 \\
+0 & 0 \\
+0 & 2.0384
+\end{array}\right]
+\\
+\hline
+\end{array}
+$$
+
+-----------------
 
 ## REFERENCES
 [1] P.F. Lambrechts et al. Robust flight control design challenge problem formulation and manual: the research civil aircraft (RCAM). Technical Publication TP-088-3, Group for aeronautical research and technology in Europe GARTEUR-FM(AG08), 1995.
