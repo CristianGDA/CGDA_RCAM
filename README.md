@@ -248,6 +248,7 @@ B_{lt} = \begin{bmatrix}
 \end{array}
 $$
 
+Notice matrices approach each other concluding a well state space matrices approximation with the computed and the reference. 
 
 ## REFERENCES
 [1] P.F. Lambrechts et al. Robust flight control design challenge problem formulation and manual: the research civil aircraft (RCAM). Technical Publication TP-088-3, Group for aeronautical research and technology in Europe GARTEUR-FM(AG08), 1995.
