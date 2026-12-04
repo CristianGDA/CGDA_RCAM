@@ -131,14 +131,14 @@ The reference flight condition is defined by the following aircraft configuratio
 | Parameter | Value |
 | :--- | :--- |
 | mass ($m$) | $120{,}000\text{ kg}$ |
-| Center of gravity position in $\mathcal{F}_b$ | $X_{cg} = 0.23\bar{c}, \ Y_{cg} = 0, \ Z_{cg} = 0$ |
+| Position of the Center of gravity in $\mathcal{F}_b$ | $X_{cg} = 0.23\bar{c}, \ Y_{cg} = 0, \ Z_{cg} = 0$ |
 
 | Input | Value |
 | :--- | :--- |
 | Trim velocity ($V_a$) | $80 \text{ m/s}$ |
 | Initial altitude ($h$) | $1000 \text{ m}$ |
 
-To obtain these matrices it is possible to rewrite manually the aircraft parameters (CoG, mass) inside of `rcam_parameters` dataclass or the other way is using OOP properties and update in `RCAM_main.py` using dot notation, then enter the trim velocity and altitude when they are requested in terminal:
+To obtain the computed state space, it is either possible to rewrite manually the aircraft default parameters (CoG, mass) inside of `rcam_parameters` dataclass or update instance attributes in `RCAM_main.py` using dot notation, then enter the trim velocity and altitude when they are requested in terminal:
 
 Following dot notation method and set the first uncommented code after instantiation
 
