@@ -123,7 +123,7 @@ Applying a $\pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynam
 --------------
 ## Code Validation
 
-To validate the nonlinear 6DOF model, trim solver, and numerical linearization, the decoupled state space matrices are compared against the linear models published in the RCAM reference documentation [2, chapter 20] [(pp. 285–287)](references/validation_models.pdf).
+To validate the nonlinear 6DOF model, trim solver, and numerical linearization, the decoupled state space matrices are compared against the linear model published in the RCAM reference documentation [2, chapter 20] [(pp. 285–287)](references/validation_models.pdf).
 
 ### Validation configuration
 The reference flight condition is defined by the following aircraft configuration and trim inputs:
