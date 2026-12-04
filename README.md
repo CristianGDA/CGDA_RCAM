@@ -138,7 +138,7 @@ The reference flight condition is defined by the following aircraft configuratio
 | Trim velocity ($V_a$) | $80 \text{ m/s}$ |
 | Initial altitude ($h$) | $1000 \text{ m}$ |
 
-To obtain the computed state space, it is either possible to rewrite manually the aircraft default parameters (CoG, mass) inside of `rcam_parameters` dataclass or update instance attributes in `RCAM_main.py` using dot notation, then enter the trim velocity and altitude when they are requested in terminal:
+To obtain the computed state space, it is either possible to rewrite manually the aircraft default parameters (CoG, mass, etc.) inside of `rcam_parameters` dataclass or update instance attributes in `RCAM_main.py` using dot notation, then enter the trim velocity and altitude when they are requested in terminal:
 
 Following dot notation method and set the first uncommented code after instantiation
 
