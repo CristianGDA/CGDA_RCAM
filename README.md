@@ -161,13 +161,11 @@ The second code's lines to uncomment are placed after flying qualities tables se
     # -----------------------------------------------------
 ```
 
-Running `RCAM_main.py` and getting the decoupled state spaces, the following results are compared:
+Running `RCAM_main.py` and getting the decoupled state spaces, the following results are compared against RCAM Reference[2]:
 
 ### Longitudinal State Space Comparison ($A_{lg}, B_{lg}$)
 
-State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$
-
-Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$
+State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ and Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$
 
 $$
 \begin{array}{|c|c|}
@@ -209,9 +207,7 @@ $$
 
 ### Lateral/Directional State Space Comparison ($A_{lt}, B_{lt}$)
 
-State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$
-
-Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$
+State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ and Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$
 
 $$
 \begin{array}{|c|c|}
