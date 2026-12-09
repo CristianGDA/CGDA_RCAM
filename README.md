@@ -125,7 +125,7 @@ Applying a $\pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynam
 
 To validate the nonlinear 6DOF model, trim solver, and numerical linearization, the decoupled state space matrices are compared against the linear model published in the RCAM reference documentation [2, chapter 20] [(pp. 285–287)](references/validation_models.pdf).
 
-### Validation configuration
+### Required Flight Condition & Code Setup
 The reference flight condition is defined by the following aircraft configuration and trim inputs:
 
 | Parameter | Value |
@@ -140,7 +140,7 @@ The reference flight condition is defined by the following aircraft configuratio
 
 To obtain the computed state space, it is either possible to rewrite manually the aircraft default parameters (CoG, mass, etc.) inside of `rcam_parameters` dataclass or update instance attributes in `RCAM_main.py` using dot notation, then enter the trim velocity and altitude when they are requested in terminal:
 
-Following dot notation method and set the first uncommented code after instantiation
+Following dot notation method, it is required to uncomment the following code's lines in `RCAM_main.py` after instantiation to update instance attributes.
 
 ```python
     # -----------------------------------------------------------------------------------------------------------------------------
@@ -152,7 +152,7 @@ Following dot notation method and set the first uncommented code after instantia
     # -----------------------------------------------------------------------------------------------------------------------------
 ```
 
-Second part of code after flying qualities tables section:
+The second code's lines to uncomment are placed after flying qualities tables section, this lines print decoupled matrices.
 
 ```python
     # ------------------- Model validation ----------------
@@ -161,16 +161,18 @@ Second part of code after flying qualities tables section:
     # -----------------------------------------------------
 ```
 
-The following results are obtain:
+Running `RCAM_main.py` and getting the decoupled state spaces, the following results are compared:
 
-### Longitudinal State-Space Comparison ($A_{lg}, B_{lg}$)
+### Longitudinal State Space Comparison ($A_{lg}, B_{lg}$)
 
-State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ | Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$.
+State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$
+
+Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$.
 
 $$
 \begin{array}{|c|c|}
 \hline
-\textbf{Computed (this work)} & \textbf{Reference (Magni et al. [2, p. 286])} \\
+\textbf{Computed using this toolkit} & \textbf{RCAM Reference Documentation[2]} \\
 \hline
 A_{lg} = \begin{bmatrix}
 -0.9825 & 0 & -0.0007 & -0.0161 \\
@@ -205,14 +207,16 @@ B_{lg} = \begin{bmatrix}
 \end{array}
 $$
 
-### Lateral-Directional State-Space Comparison ($A_{lt}, B_{lt}$)
+### Lateral/Directional State Space Comparison ($A_{lt}, B_{lt}$)
 
-State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ | Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$.
+State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$
+
+Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$.
 
 $$
 \begin{array}{|c|c|}
 \hline
-\textbf{Computed (this work) } & \textbf{Reference (Magni et al. [2, p. 285])} \\
+\textbf{Computed using this toolkit} & \textbf{RCAM Reference Documentation[2]} \\
 \hline
 A_{lt} = \begin{bmatrix}
 -1.2668 & 0.5499 & 0 & 0 & -0.0242 \\
