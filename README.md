@@ -167,7 +167,7 @@ Running `RCAM_main.py` and getting the decoupled state spaces, the following res
 
 State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$
 
-Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$.
+Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$
 
 $$
 \begin{array}{|c|c|}
@@ -211,7 +211,7 @@ $$
 
 State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$
 
-Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$.
+Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$
 
 $$
 \begin{array}{|c|c|}
