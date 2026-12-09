@@ -154,7 +154,7 @@ def trim_straight_level_flight(V_des, h, aircraft_model_object):
     if sol_z.success:
 
         print(Style.BRIGHT + "- RESULT: " + Style.NORMAL + Fore.GREEN + f"{sol_z.message}")
-        print(Style.BRIGHT + "- Final unc_cost_function residual value: "  + Style.NORMAL + f"{sol_z.fun:.5e}")
+        print(Style.BRIGHT + "- FINAL COST FUNCTION RESIDUAL VALUE: "  + Style.NORMAL + f"{sol_z.fun:.5e}")
         print("")
         
         print(Fore.CYAN +"="*40 + " STEADY STATES VALUES " + "="*40)

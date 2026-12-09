@@ -47,6 +47,7 @@ from trim_straight_level import trim_straight_level_flight
 from linearization import linearization                         
 from stability_qualities import stability_analysis
 from doublet_response import response_doublet_input
+from validation import validation_hdbk
 
 
 def main():
@@ -97,6 +98,14 @@ def main():
     # Step 1. Instantiate parameters and aircraft model
     param_profile1 = RCAM_parameters()
     rcam_model1 = Aircraft_model(param_profile1)
+
+    # -----------------------------------------------------------------------------------------------------------------------------
+    # Uncomment to validate the linear model against RCAM linear model from RCAM reference documentation [2], Chapter 20 (pp. 285-286)
+    # Position of the Center of Gravity (stablished by documentation)
+    #param_profile1.Xcg = 0.23*param_profile1.cbar
+    #param_profile1.Ycg = 0.0
+    #param_profile1.Zcg = 0.0
+    # -----------------------------------------------------------------------------------------------------------------------------
     
     # Step 2. User inputs
     # Validate Desired Cruise Speed [m/s]
@@ -139,6 +148,11 @@ def main():
     # Step 5. Dynamic stability and MIL-HDBK-1797A flying qualities tables
     stability_analysis(A_transformed)
 
+    # ------------------- Model validation ----------------
+    # Print decoupled matrices reordered to the RCAM reference documentation [2], Chapter 20 (pp. 285-286)
+    #validation_hdbk(A,B)
+    # -----------------------------------------------------
+
     # Step 6. Interactive menu for doublet response plots
     while True:
 
@@ -162,3 +176,4 @@ def main():
 # Required for Pytest
 if __name__ == "__main__":
     main()
+    

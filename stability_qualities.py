@@ -83,7 +83,9 @@ def stability_analysis(A_transformed):
     }
 
     # Display table
-    print(Style.BRIGHT + "- LONGITUDINAL DYNAMIC STABILITY CHARACTERISTICS:" + Style.NORMAL)
+    print(Style.BRIGHT + Fore.CYAN + "- LONGITUDINAL DYNAMIC STABILITY CHARACTERISTICS:", end="\n")
+
+
     print(tabulate(
                     long_list,
                     headers=headers_map1,
@@ -141,7 +143,7 @@ def stability_analysis(A_transformed):
     "Reference": Style.BRIGHT +"Reference\n(MIL-HDBK-1797A)" + Style.RESET_ALL}
 
     print("\n")
-    print(Style.BRIGHT + "- LONGITUDINAL FLYING QUALITIES COMPLIANCE (MIL-HDBK-1797A):" + Style.NORMAL)
+    print(Style.BRIGHT + Fore.CYAN + "- LONGITUDINAL FLYING QUALITIES COMPLIANCE (MIL-HDBK-1797A):", end="\n")
 
     # Display table
     print(tabulate([damp_ratio_sp, damp_ratio_ph],
@@ -198,7 +200,8 @@ def stability_analysis(A_transformed):
     }
 
     # Display table
-    print(Style.BRIGHT + "- LATERAL/DIRECTIONAL DYNAMIC STABILITY CHARACTERISTICS:" + Style.NORMAL)
+    print(Style.BRIGHT + Fore.CYAN + "- LATERAL/DIRECTIONAL DYNAMIC STABILITY CHARACTERISTICS:", end="\n")
+
     print(tabulate(lat_dir_list,
                     headers=headers_map,
                     tablefmt="fancy_grid", 
@@ -281,8 +284,7 @@ def stability_analysis(A_transformed):
         "Reference": Style.BRIGHT +"Reference\n(MIL-HDBK-1797A)" + Style.RESET_ALL}
 
     print("\n")
-    print(Style.BRIGHT + "- LATERAL/DIRECTIONAL FLYING QUALITIES COMPLIANCE (MIL-HDBK-1797A):" + Style.NORMAL)
-
+    print(Style.BRIGHT + Fore.CYAN + "- LATERAL/DIRECTIONAL FLYING QUALITIES COMPLIANCE (MIL-HDBK-1797A):", end="\n")
     print(tabulate(mode_param,
                     headers=headers_map2,
                     tablefmt="fancy_grid", 

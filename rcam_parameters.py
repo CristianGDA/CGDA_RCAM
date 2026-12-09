@@ -235,9 +235,9 @@ class RCAM_parameters:
 
             # Compute position of the Centre of Gravity (CG) of the RCAM 
             # defined in the fixed aircraft reference frame "Fm" 
-            self.Xcg: float = 0.23*self.cbar         # X position wrt the Fm frame.  Range given by RCAM Report (0.15*cbar <= Xcg <= 0.31*cbar)
+            self.Xcg: float = 0.23*self.cbar         # X position wrt the Fm frame.  Range given by RCAM Report (0.15*cbar <= Xcg <= 0.31*cbar),
             self.Ycg: float = 0.0*self.cbar          # Y position wrt the Fm frame.  Range given by RCAM Report (-0.03*cbar <= Ycg <= 0.03*cbar)
-            self.Zcg: float = 0.10*self.cbar         # Z position wrt the Fm frame.  Range given by RCAM Report (0.00*cbar <= Zcg <= 0.21*cbar)
+            self.Zcg: float = 0.10*self.cbar         # Z position wrt the Fm frame.  Range given by RCAM Report (0.00*cbar <= Zcg <= 0.21*cbar),
 
             # Position of the Aerodynamic Centre (AC) of the wing/body 
             # defined in the fixed aircraft reference frame "Fm" 

@@ -273,11 +273,11 @@ class Aircraft_model:
         # Note: From RCAM documentation, Mean Aerodynamic Chord (cbar) is used as the reference length
         MAac_b = self.aero_moment_coeff()*self.Q*self.params.S*self.params.cbar
 
-        # Step 2. Define the position vector of the CG wrt the aircraft fixed reference frame Fm
-        rcg_b = np.array([self.params.Xcg, self.params.Ycg, self.params.Zcg])
+        # Step 2. Position vector of CG transformed from Fm (X aft, Z up) to Fb (x fwd, z down)
+        rcg_b = np.array([-self.params.Xcg, self.params.Ycg, -self.params.Zcg])
 
-        # Step 3. Define the position vector of the AC wrt the aircraft fixed reference frame Fm
-        rac_b = np.array([self.params.Xac, self.params.Yac, self.params.Zac])
+        # Step 3. Position vector of AC transformed from Fm to Fb
+        rac_b = np.array([-self.params.Xac, self.params.Yac, -self.params.Zac])
 
         # Step 4. Compute the moment transfer contribution about CG due to the aerodynamic forces acting at AC
         # M_transfer = FA_b x r. Where r = (rcg_b - rac_b) is the lever arm vector

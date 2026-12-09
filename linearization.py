@@ -148,14 +148,14 @@ def linearization(z0, aircraft_model_object, step_size=1e-6):
         # ----- Step 6. Report linearization results -----
     print("\n")
     print("="*45)
-    print(Style.BRIGHT + "*** LINEALIZATION AROUND THE TRIM CONDITION ***" )
+    print(Style.BRIGHT + "*** LINEARIZATION AROUND THE TRIM CONDITION ***" )
     print(f"    delta_x_dot = A*delta_x + B*delta_u")
     print("="*45)
     print("")
 
 
     # ----- Display decoupled state matrix A ------
-    print(Style.BRIGHT + "- DECOUPLED STATE MATRIX [A]:")
+    print(Style.BRIGHT + Fore.CYAN + "- DECOUPLED STATE MATRIX [A]:", end="\n")
 
     state_derivatives = ["u_dot", "w_dot", "q_dot", "theta_dot", "v_dot", "p_dot", "r_dot", "phi_dot", "psi_dot"]
 
@@ -197,7 +197,8 @@ def linearization(z0, aircraft_model_object, step_size=1e-6):
 
 # ----- Display decoupled Control Input matrix B ------
     print("\n")
-    print(Style.BRIGHT + "- DECOUPLED CONTROL INPUT MATRIX [B]:" + Style.NORMAL)
+    print(Style.BRIGHT + Fore.CYAN + "- DECOUPLED CONTROL INPUT MATRIX [B]:", end="\n")
+
 
     B_table = []
     for i in range(n_states):
