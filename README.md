@@ -255,6 +255,22 @@ $$
 
 Notice that the computed longitudinal and lateral/directional state space matrices are very closed to the RCAM reference documentation [2], confirming the numerical accuracy of this toolkit. 
 
+## Toolkit Installation 
+
+Prerequisites: 
+* Python version 3.13.14
+* requirements.txt
+* repository clone
+
+Steps:
+1. Clone the repository.
+
+```bash
+   git clone [https://github.com/tu-usuario/tu-repositorio.git](https://github.com/tu-usuario/tu-repositorio.git)
+   cd tu-repositorio
+
+   
+
 ## REFERENCES
 [1] P.F. Lambrechts et al. Robust flight control design challenge problem formulation and manual: the research civil aircraft (RCAM). Technical Publication TP-088-3, Group for aeronautical research and technology in Europe GARTEUR-FM(AG08), 1995.
 
