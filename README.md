@@ -138,9 +138,9 @@ The reference flight condition is defined by the following aircraft configuratio
 | Trim velocity ($V_a$) | $80 \text{ m/s}$ |
 | Initial altitude ($h$) | $1000 \text{ m}$ |
 
-To obtain the computed state space, it is either possible to rewrite manually the aircraft default parameters (CoG, mass, etc.) inside of `rcam_parameters` dataclass or update instance attributes in `RCAM_main.py` using dot notation, then enter the trim velocity and altitude when they are requested in terminal:
+To obtain the computed state space matrices, it is either possible to manually rewrite the aircraft default parameters (CoG, mass, etc.) inside the `rcam_parameters` dataclass or update instance attributes in `RCAM_main.py` using dot notation, then enter the trim airspeed and altitude when it is requested in the terminal window:
 
-Following dot notation method, it is required to uncomment the following code's lines in `RCAM_main.py` after instantiation to update instance attributes.
+Using dot notation approach, it is required to uncomment the following lines of code in `RCAM_main.py` after instantiation to update the instance attributes.
 
 ```python
     # -----------------------------------------------------------------------------------------------------------------------------
@@ -152,7 +152,7 @@ Following dot notation method, it is required to uncomment the following code's 
     # -----------------------------------------------------------------------------------------------------------------------------
 ```
 
-The second code's lines to uncomment are placed after flying qualities tables section, this lines print decoupled matrices.
+Next, uncomment the validation call located after the flying qualities tables section to print the decoupled matrices.
 
 ```python
     # ------------------- Model validation ----------------
@@ -161,11 +161,13 @@ The second code's lines to uncomment are placed after flying qualities tables se
     # -----------------------------------------------------
 ```
 
-Running `RCAM_main.py` and getting the decoupled state spaces, the following results are compared against RCAM Reference[2]:
+Running `RCAM_main.py` produces the decoupled state space matrices, which are compared against RCAM Reference Documentation [2]:
 
 ### Longitudinal State Space Comparison ($A_{lg}, B_{lg}$)
 
-State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ and Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$
+State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ with the Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$
+
+ (the reference documentation combines symmetric throttle into a single column $\delta_{TH}$).
 
 $$
 \begin{array}{|c|c|}
@@ -195,10 +197,10 @@ B_{lg} = \begin{bmatrix}
 \end{bmatrix}
 &
 B_{lg} = \begin{bmatrix}
--2.4379 & 0.2912 & 0.2911  \\
-0 & 0 & 0 \\
-0.1837 & 9.8100 & 9.8070 \\
--6.4785 & 0 & 0
+-2.4379 & 0.2912\\
+0 & 0\\
+0.1837 & 9.8100\\
+-6.4785 & 0
 \end{bmatrix}
 \\
 \hline
@@ -207,7 +209,7 @@ $$
 
 ### Lateral/Directional State Space Comparison ($A_{lt}, B_{lt}$)
 
-State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ and Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$
+State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ with the Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$
 
 $$
 \begin{array}{|c|c|}
@@ -251,7 +253,7 @@ B_{lt} = \begin{bmatrix}
 \end{array}
 $$
 
-Notice matrices approach each other concluding a well state space matrices approximation with the computed and the reference. 
+Notice that the computed longitudinal and lateral/directional state space matrices are very closed to the RCAM reference documentation [2], confirming the numerical accuracy of this toolkit. 
 
 ## REFERENCES
 [1] P.F. Lambrechts et al. Robust flight control design challenge problem formulation and manual: the research civil aircraft (RCAM). Technical Publication TP-088-3, Group for aeronautical research and technology in Europe GARTEUR-FM(AG08), 1995.
