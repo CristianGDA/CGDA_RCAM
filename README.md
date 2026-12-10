@@ -279,6 +279,26 @@ cd CGDA_RCAM
 4. When input is requested, enter the desired trim airspeed ($V_a$) and altitude ($h$) to compute the trim condition, linear state space matrices, and flying qualities tables.
    
 
+## Project Structure
+```text
+CGDA_RCAM/
+├── img/                      # Figures, plots and tables for documentation
+├── references/               # RCAM reference documentation and supporting literature
+├── thesis_extract/           # Mathematical derivation (equations of motion, RCAM dynamics, trim and linearization) extracted from Cristian's thesis
+├── RCAM_main.py              # Main Flight Dynamics Toolkit entry (trim, linearization, flying qualities and doublet input response plot)
+├── rcam_parameters.py        # Aircraft physics and inertia, aerodynamic, propulsion and actuator dynamics parameters (dataclass)
+├── aircraft_model.py         # Nonlinear 6DoF RCAM equations of motion and navigation (class)
+├── trim_straight_level.py    # Straight and level flight trim computation
+├── linearization.py          # Numerical linearization and state space decoupling
+├── stability_qualities.py    # Modal analysis and flying qualities evaluation against MIL-HDBK-1797A
+├── doublet_response.py       # Control surface and engine throttle doublet input and time domain response simulation
+├── validation.py             # Matrix reordering against RCAM reference documentation
+├── requirements.txt          # Required Python libraries
+└── README.md                 # Project documentation
+```
+
+
+
 ## REFERENCES
 [1] P.F. Lambrechts et al. Robust flight control design challenge problem formulation and manual: the research civil aircraft (RCAM). Technical Publication TP-088-3, Group for aeronautical research and technology in Europe GARTEUR-FM(AG08), 1995.
 
