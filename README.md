@@ -257,19 +257,25 @@ Notice that the computed longitudinal and lateral/directional state space matric
 
 ## Toolkit Installation 
 
-Prerequisites: 
+Software requisites: 
 * Python version 3.13.14
-* requirements.txt
-* repository clone
 
 Steps:
-1. Clone the repository.
+1. Clone the repository via Git Bash.
 
 ```bash
-   git clone [https://github.com/tu-usuario/tu-repositorio.git](https://github.com/tu-usuario/tu-repositorio.git)
-   cd tu-repositorio
+   git clone https://github.com/CristianGDA/CGDA_RCAM.git
 ```
 
+2. From the CGDA_RCAM file cloned, install requirements package using python terminal or VS Code terminal
+   
+```python
+   pip install -r requirements.txt
+```
+
+3. Run the toolkit executing the main script called: `RCAM_main.py`
+   
+4. When input be requested, enter the desired trim airspeed ($V_a$) and altitude ($h$) to compute the trim condition, linear state space matrices, and flying qualities tables.
    
 
 ## REFERENCES
