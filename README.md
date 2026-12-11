@@ -156,7 +156,7 @@ Using dot notation approach, it is required to uncomment the following lines of 
     # -----------------------------------------------------------------------------------------------------------------------------
 ```
 
-Next, uncomment the validation call located after the flying qualities tables section to print the decoupled matrices.
+Next, uncomment the validation call located after the flying qualities tables section to display the decoupled matrices.
 
 ```python
     # ------------------- Model validation ----------------
@@ -169,9 +169,9 @@ Running `RCAM_main.py` produces the decoupled state space matrices, which are co
 
 ### Longitudinal State Space Comparison ($A_{lg}, B_{lg}$)
 
-State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ with the Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$
+State vector: $x_{lg} = [q,\ \theta,\ u,\ w]^T$ and Control vector: $u_{lg} = [\delta_e,\ \delta_{th1},\ \delta_{th2}]^T$
 
- (the reference documentation combines symmetric throttle into a single column $\delta_{TH}$).
+ (In the reference documentation, control matrix combines symmetric throttle into a single column $\delta_{TH}$).
 
 $$
 \begin{array}{|c|c|}
@@ -211,9 +211,9 @@ B_{lg} = \begin{bmatrix}
 \end{array}
 $$
 
-### Lateral/Directional State Space Comparison ($A_{lt}, B_{lt}$)
+### Lateral-Directional State Space Comparison ($A_{lt}, B_{lt}$)
 
-State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ with the Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$
+State vector: $x_{lt} = [p,\ r,\ \phi,\ \psi,\ v]^T$ and the Control vector: $u_{lt} = [\delta_a,\ \delta_r]^T$
 
 $$
 \begin{array}{|c|c|}
@@ -257,9 +257,9 @@ B_{lt} = \begin{bmatrix}
 \end{array}
 $$
 
-Notice that the computed longitudinal and lateral/directional state space matrices are very closed to the RCAM reference documentation [2], confirming the numerical accuracy of this toolkit. 
+Notice that the computed longitudinal and lateral-directional state space matrices are very closed to the RCAM reference documentation[2], it confirms the numerical accuracy of this toolkit. 
 
-## Toolkit Installation and Usage
+## TOOLKIT INSTALLATION AND USAGE
 
 Software requirements: 
 * Python version 3.13 
@@ -283,7 +283,7 @@ cd CGDA_RCAM
 4. When input is requested, enter the desired trim airspeed ($V_a$) and altitude ($h$) to compute the trim condition, linear state space matrices, and flying qualities tables.
    
 
-## Project Structure
+## PROJECT STRUCTURE
 ```text
 CGDA_RCAM/
 ├── img/                      # Figures, plots and tables for documentation
