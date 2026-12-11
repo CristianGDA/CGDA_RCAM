@@ -297,7 +297,7 @@ CGDA_RCAM/
 └── README.md                 # Project documentation
 ```
 
-##FUTURE WORK
+## FUTURE WORK
 This toolkit will be expanded toward flight control system design and real time simulation to generate engineering data as well as to test, validate and compare control system architectures. The following extensions are proposed:
 
 * **Flight Control System Design:** Implement, simulate, and compare different control architectures such as autopilots, Stability Augmentation Systems (SAS) and Control Augmentation Systems (CAS) validating them on the nonlinear 6-DoF model.
