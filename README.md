@@ -297,6 +297,15 @@ CGDA_RCAM/
 └── README.md                 # Project documentation
 ```
 
+##FUTURE WORK
+This toolkit will be expanded toward flight control system design and real time simulation to generate engineering data as well as to test, validate and compare control system architectures. The following extensions are proposed:
+
+* **Flight Control System Design:** Implement, simulate, and compare different control architectures such as autopilots, Stability Augmentation Systems (SAS) and Control Augmentation Systems (CAS) validating them on the nonlinear 6-DoF model.
+* **Fault and Parametric Uncertainty:** Create simulations where asymmetric thrust, stuck control surfaces and parametric uncertainties are introduced to evaluate controller robustness.
+* **Coordinated Turn Trim:** Extend the trim solver beyond straight and level flight.
+* **Joystick Integration:** Integrate a Thrustmaster joystick for real time manual flight simulation allowing the user to engage and disengage autopilot, SAS and CAS modes.
+
+
 
 
 ## REFERENCES
