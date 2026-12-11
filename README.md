@@ -25,7 +25,7 @@ This toolkit models, simulates and evaluates the nonlinear and linearized 6-DoF 
 ## RESULTS
 
 > ### Terminal Inputs
-Running `RCAM_main.py`, the terminal will require two input to define the steady state, straight and level flight condition.
+Running `RCAM_main.py`, the terminal will require two inputs to define the steady state, straight and level flight condition.
 
 **Desired trim airspeed ($V_a$):** Because the RCAM aerodynamic model is defined for the approach envelope, valid trim airspeed range comes from `60 m/s` to `140 m/s` (near upper engine thrust saturation). 
 
