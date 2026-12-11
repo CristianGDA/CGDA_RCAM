@@ -19,9 +19,9 @@ This toolkit models, simulates and evaluates the nonlinear and linearized 6-DoF 
 6. **Nonlinear time domain response:** Compares ideal (instantaneous) control inputs against modeled actuator and engine throttle dynamics including rate and position limits, under doublet inputs.
 
 > [!IMPORTANT]
-> **Modeling Assumptions:** The equations of motion and navigation assume a flat, non rotating Earth with constant air density and gravity (no altitude effects). Consequently, trim computation only requires as input the airspeed and a reference altitude.
-
-
+> **Modeling Assumptions & Limitations:**
+> - The equations of motion and navigation assume a flat, non-rotating Earth with constant air density and gravity (no altitude effects). Therefore, trim computation only requires the desired airspeed and a reference altitude as inputs.
+> - The flat, non-rotating Earth and constant atmosphere assumptions limit the model to local flight analysis and is not design for long range trajectories or large altitude variations.
 ## RESULTS
 
 > ### Terminal Inputs
