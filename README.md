@@ -309,7 +309,11 @@ This toolkit will be expanded toward flight control system design and real time 
 * **Coordinated Turn Trim:** Extend the trim solver beyond straight and level flight.
 * **Joystick Integration:** Integrate a Thrustmaster joystick for real time manual flight simulation allowing the user to engage and disengage autopilot, SAS and CAS modes.
 
+## LICENSE
+This project is licensed under the **MIT License**. Please feel free to use, modify, and share this flight dynamics RCAM toolkit.
 
+## CONTACT
+If you have any questions or find any bugs, please feel free to contact me at: cgomezdaza@hotmail.com
 
 
 ## REFERENCES
