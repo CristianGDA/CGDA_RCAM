@@ -121,7 +121,7 @@ Three subplots are displayed:
 - **Bottom subplot (Airspeed and Altitude):** Shows the phugoid energy exchange (kinetic and potential) between airspeed ($V$) and altitude ($h$) 
 
 ##### - Lateral-Directional Example: Rudder Doublet
-Applying a $ \pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynamics, showing the **Dutch roll** oscillation and the spiral mode:
+Applying a $\pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynamics, showing the **Dutch roll** oscillation and the spiral mode:
 <p align="center">
   <img src="img/rudder_doublet.png" width="600">
 </p>
@@ -261,7 +261,7 @@ B_{lt} = \begin{bmatrix}
 \end{array}
 $$
 
-Notice that the computed longitudinal and lateral-directional state space matrices are very closed to the RCAM reference documentation[2], it confirms the numerical accuracy of this toolkit. 
+Notice that the computed longitudinal and lateral-directional state space matrices are very close to the RCAM reference documentation[2], it confirms the numerical accuracy of this toolkit. 
 
 ## TOOLKIT INSTALLATION AND USAGE
 
