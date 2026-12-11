@@ -23,7 +23,7 @@ This toolkit models, simulates and evaluates the nonlinear and linearized 6-DoF 
 > ### Terminal Inputs
 Running `RCAM_main.py`, the terminal will require two input to define the steady state, straight and level flight condition.
 
-**Desired trim airspeed ($V_a$):** Because the RCAM aerodynamic model is defined for the approach envelope, valid trim airspeed range converges from `60 m/s` to `140 m/s` (near upper engine thrust saturation). 
+**Desired trim airspeed ($V_a$):** Because the RCAM aerodynamic model is defined for the approach envelope, valid trim airspeed range comes from `60 m/s` to `140 m/s` (near upper engine thrust saturation). 
 
 **Initial altitude ($h$):** Sets as initial altitude reference for time domain responses. From GARTEUR RCAM specification[1, 2], air density is assumed constant at standard sea level conditions ($\rho = 1.225\text{ kg/m}^3$) regardless of altitude.
 
@@ -45,7 +45,7 @@ After entering the inputs, the terminal displays the following results:
 
 #### 1. **Simulation Header and Summary**
 
-Displays the aircraft information, selected flight condition, and the **MIL-HDBK-1797A** reference standard used for flying qualities evaluation.
+Displays the aircraft information, flight condition, and the **MIL-HDBK-1797A** reference standard used for flying qualities evaluation.
 
 <p align="center">
   <img src="img/summary.png" width="500" alt="Summary description">
@@ -56,7 +56,7 @@ Displays the aircraft information, selected flight condition, and the **MIL-HDBK
 
 Two summary tables are displayed: the steady state trim vector ($x_0$) and the input vector ($u_e$) required to maintain trim condition. These vectors are computed via SLSQP, converging in this example to a residual of $8.9467 \times 10^{-10}$
 
-At the desired trim airspeed $V_a = 85\text{m/s}$, straight and level is maintained with $\theta = \alpha = 0.3364^\circ$. It requires a elevator deflection of $\delta_e = -5.9689^\circ$, and symmetric throttle settings of $\delta_{th1} = \delta_{th2} = 4.5651^\circ$ which is within actuator limits.
+At the desired trim airspeed of $V_a = 85\text{m/s}$, straight and level flight is maintained with $\theta = \alpha = 0.3364^\circ$. To achieve this flight condition, the  elevator requires a deflection of $\delta_e = -5.9689^\circ$, and symmetric throttle settings of $\delta_{th1} = \delta_{th2} = 4.5651^\circ$ which is within actuator limits. More details consult [chapter 2](thesis_extract/chapter_2_rcam_model.pdf).
 
 > [!NOTE]
 > These trim vectors ( $x_0$,  $u_e$) are used to initialize the nonlinear time domain simulation in steady state, straight and level flight condition. They are also used to linearize around the trim condition and for control system design.
@@ -75,12 +75,12 @@ Displays the linearized $9 \times 9$ state matrix (reordered into decoupled long
 
 
 
-#### 4. **Dynamic Stability & Flying Qualities Assessment**
+#### 4. **Dynamic Stability and Flying Qualities Assessment**
    
-Summarizes the modal parameters for longitudinal and lateral/directional flight modes and evaluates Level 1 compliance against **MIL-HDBK-1797A** for Class III (Large, heavy, low to medium maneuverability aircraft transport), Category B (Cruise)[4].
+Summarizes the modal parameters for longitudinal and lateral-directional flight modes and evaluates Level 1 compliance against **MIL-HDBK-1797A** for Class III (Large, heavy, low to medium maneuverability aircraft transport), Category B (Cruise)[4].
 
 > [!NOTE]
-> **FLYING QUALITIES LEVELS:** From MIL-HDBK-1797, flying qualities are graded by pilot workload and mission effectiveness rather than strict stability.
+> **FLYING QUALITIES LEVELS:** From MIL-HDBK-1797A, flying qualities are graded by pilot workload and mission effectiveness rather than strict stability.
 > - **Level 1 (Satisfactory):** Flying qualities clearly adequate for the mission flight phase. Desired performance is achievable with no more than minimal pilot compensation.
 > - **Level 2 (Acceptable):** Flying qualities adequate to accomplish the mission Flight Phase, but with some increase in pilot workload or degradation in mission effectiveness, or both.
 > - **Level 3 (Controllable):** The aircraft can still be controlled safely, though pilot workload is excessive or mission effectiveness is inadequate, or both.
@@ -92,7 +92,7 @@ Summarizes the modal parameters for longitudinal and lateral/directional flight 
 At this trim condition, all modes satisfy the evaluated Level 1 criteria, which confirms the dynamic stability for Category B flight phases without requiring stability augmentation.
 
 
-#### 5. Nonlinear doublet response 
+#### 5. Nonlinear Doublet Response 
 A selection menu allows plotting the nonlinear time domain responses to doublet input on each control surface or symmetric engine throttle. 
 
 > [!TIP]
@@ -102,7 +102,7 @@ A selection menu allows plotting the nonlinear time domain responses to doublet 
   <img src="img/plot_menu.png" width="500">
 </p>
 
-##### Longitudinal Example: Engine Throttle Doublet
+##### - Longitudinal Example: Engine Throttle Doublet
 
 The following plot shows the response to a symmetric **$\pm 3^\circ$ engine throttle doublet** applied around the trim engine throttle value ($\delta_{th1,2} = 4.5651^\circ \pm 3^\circ$), starting at $t = 10\text{ s}$ with a $5\text{ s}$ pulse duration per half cycle ($10\text{–}15\text{ s}$ positive pulse, $15\text{–}20\text{ s}$ negative pulse):
 
@@ -110,37 +110,39 @@ The following plot shows the response to a symmetric **$\pm 3^\circ$ engine thro
   <img src="img/engine_doublet.png" width="600">
 </p>
 
-Three subplots are presented:
+Three subplots are displayed:
 
-- **Top subplot (Control Input):** Compares the ideal doublet command (dashed) against the modeled engine doublet response (solid) implemented as a first order model (time constant, saturation and rate limits are defined in dataclass `rcam_parameters.py` )
-- **Middle subplot (Attitude & Incidence):** Compares angle of attack ($\alpha$) and pitch attitude angle ($\theta$) for the ideal vs modeled engine doublet response. This plot illustrates short period transient followed by the phugoid oscillation.
-- **Bottom subplot (Airspeed & Altitude):** Shows the phugoid energy exchange (kinetic and potential) between airspeed ($V$) and altitude ($h$) 
+- **Top subplot (Control Input):** Compares the ideal doublet command (dashed) against the modeled engine throttle doublet response (solid) implemented as a first-order model (time constant, saturation and rate limits are defined in dataclass `rcam_parameters.py` )
+- **Middle subplot (Attitude and Incidence):** Compares angle of attack ($\alpha$) and pitch attitude angle ($\theta$) for the ideal vs modeled engine doublet response. This plot illustrates short period transient followed by the phugoid oscillation.
+- **Bottom subplot (Airspeed and Altitude):** Shows the phugoid energy exchange (kinetic and potential) between airspeed ($V$) and altitude ($h$) 
 
-##### Lateral/Directional Example: Rudder Doublet
-Applying a $\pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynamics, showing the **Dutch roll** oscillation and the spiral mode:
+##### - Lateral-Directional Example: Rudder Doublet
+Applying a $ \pm 3^\circ$ **rudder doublet** excites the coupled yaw–roll dynamics, showing the **Dutch roll** oscillation and the spiral mode:
 <p align="center">
   <img src="img/rudder_doublet.png" width="600">
 </p>
 
 --------------
-## Code Validation
+## CODE VALIDATION
 
-To validate the nonlinear 6DOF model, trim solver, and numerical linearization, the decoupled state space matrices are compared against the linear model published in the RCAM reference documentation [2, chapter 20] [(pp. 285–287)](references/validation_models.pdf).
+To validate the nonlinear 6-DoF model, trim solver, and numerical linearization, the decoupled state space matrices are compared against the linear model published in the RCAM reference documentation [2, chapter 20] [(pp. 285–287)](references/validation_models.pdf).
 
-### Required Flight Condition & Code Setup
-The reference flight condition is defined by the following aircraft configuration and trim inputs:
+### Required Flight Condition and Code Setup
+The reference flight condition is defined by the following aircraft configuration:
 
 | Parameter | Value |
 | :--- | :--- |
 | mass ($m$) | $120{,}000\text{ kg}$ |
 | Position of the Center of gravity in $\mathcal{F}_b$ | $X_{cg} = 0.23\bar{c}, \ Y_{cg} = 0, \ Z_{cg} = 0$ |
 
+And the following desired trim inputs:
+
 | Input | Value |
 | :--- | :--- |
 | Trim velocity ($V_a$) | $80 \text{ m/s}$ |
 | Initial altitude ($h$) | $1000 \text{ m}$ |
 
-To obtain the computed state space matrices, it is either possible to manually rewrite the aircraft default parameters (CoG, mass, etc.) inside the `rcam_parameters` dataclass or update instance attributes in `RCAM_main.py` using dot notation, then enter the trim airspeed and altitude when it is requested in the terminal window:
+To obtain the computed state space matrices, it is either possible to manually rewrite the aircraft default parameters (CoG, mass, etc.) inside the `rcam_parameters.py` dataclass or update instance attributes in `RCAM_main.py` using dot notation, then enter the trim airspeed and altitude when it is requested in the terminal window:
 
 Using dot notation approach, it is required to uncomment the following lines of code in `RCAM_main.py` after instantiation to update the instance attributes.
 
