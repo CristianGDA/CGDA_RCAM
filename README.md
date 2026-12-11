@@ -1,31 +1,31 @@
-# NONLINEAR 6DOF TRIM, LINEARIZATION AND FLYING QUALITIES ASSESSMENT FOR THE GARTEUR RCAM
+# NONLINEAR 6-DOF TRIM, LINEARIZATION AND FLYING QUALITIES ASSESSMENT FOR THE GARTEUR RCAM
 
 Flight dynamics toolkit for the twin engine Research Civil Aircraft Model (RCAM), which was developed by the Group for Aeronautical Research and Technology in Europe (GARTEUR[1, 2]).
 
 > [!TIP]
-> **RCAM background:** The derivation of the 6DoF equations of motion with the reference frames, and RCAM physical, geometric and aerodynamic parameters is detailed in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) (in Spanish) of my thesis. The trim computation and numerical linearization algorithms (originally developed in MATLAB/Simulink) are documented in [Chapter 3](thesis_extract/chapter_3_trim_linearization.pdf) (in Spanish).
+> **RCAM background:** The derivation of the 6-DoF equations of motion with the reference frames, and RCAM physical, geometric and aerodynamic parameters is detailed in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) (in Spanish) of my thesis. The trim computation and numerical linearization algorithms (originally developed in MATLAB/Simulink) are documented in [Chapter 3](thesis_extract/chapter_3_trim_linearization.pdf) (in Spanish).
 
 > [!TIP]
-> If a PDF fails to load or appears blank in GitHub's web viewer, download the file to open it locally.
+> If a PDF fails to load or appears blank in GitHub's web viewer, please download the file to open it locally.
 
 ## OVERVIEW
-This program computes and evaluates the aircraft dynamics in a steady, straight and level flight condition through the following implementations:
+This toolkit models, simulates and evaluates the nonlinear and linearized 6-DoF flight dynamics of the GARTEUR RCAM around a steady, straight and level trim condition through the following implementations:
 
-1. **Nonlinear 6DoF RCAM dynamics:** Implements the GARTEUR RCAM equations of motion including mass, inertia, and geometric parameters, aerodynamic forces and moments, and twin engine propulsion.
-2. **Actuator and engine dynamics:** Models first order actuators and engine with position and rate saturations for control inputs ($\delta_a$, $\delta_e$, $\delta_r$, $\delta_{th1}$, $\delta_{th2}$).
+1. **Nonlinear 6-DoF RCAM dynamics:** Implements the GARTEUR RCAM equations of motion including mass, inertia, and geometric parameters, aerodynamic forces and moments, and twin engine propulsion.
+2. **Actuator and engine dynamics:** Models actuator and engine throttle dynamics using first-order systems with position and rate saturations for all control inputs ($\delta_a$, $\delta_e$, $\delta_r$, $\delta_{th1}$, $\delta_{th2}$).
 3. **Trim solver:** Computes the steady state, straight and level flight condition via constrained numerical optimization (SLSQP).
-4. **Numerical linearization:** Extracts decoupled longitudinal and lateral/directional state space matrices ($A$, $B$) via central finite differences.
+4. **Numerical linearization:** Extracts decoupled longitudinal and lateral-directional state space matrices ($A$, $B$) via central finite differences.
 5. **Flying qualities assessment:** Evaluates flight modes against **MIL-HDBK-1797A (Class III, Category B)** Level 1 criteria[3].
-6. **Nonlinear time domain response:** Compares ideal (instantaneous) control inputs against modeled actuator and engine dynamics with rate and position limits under control surface and engine throttle doublet inputs.
+6. **Nonlinear time domain response:** Compares ideal (instantaneous) control inputs against modeled actuator and engine throttle dynamics including rate and position limits, under doublet inputs.
 
 ## RESULTS
 
-> ### TERMINAL INPUTS
-Running "RCAM_main.py", the terminal will require two input to define the steady state, straight and level flight condition.
+> ### Terminal Inputs
+Running `RCAM_main.py`, the terminal will require two input to define the steady state, straight and level flight condition.
 
-**Desired trim velocity $V_a$:** Because the RCAM aerodynamic model is defined for the approach envelope, valid trim airspeed range converges from `60 m/s` to `140 m/s` (near upper engine thrust saturation). 
+**Desired trim airspeed ($V_a$):** Because the RCAM aerodynamic model is defined for the approach envelope, valid trim airspeed range converges from `60 m/s` to `140 m/s` (near upper engine thrust saturation). 
 
-**Initial altitude $h$:** Sets as initial altitude reference for time domain responses. From GARTEUR RCAM specification[1, 2], air density is assumed constant at standard sea level conditions ($\rho = 1.225\text{ kg/m}^3$) regardless of altitude.
+**Initial altitude ($h$):** Sets as initial altitude reference for time domain responses. From GARTEUR RCAM specification[1, 2], air density is assumed constant at standard sea level conditions ($\rho = 1.225\text{ kg/m}^3$) regardless of altitude.
 
 > [!TIP]
 > **Aircraft configuration:** Mass, inertia tensor, center of gravity position, geometric properties and others can be modified in `rcam_parameters.py` or reassigned on the parameter dataclass instance in `RCAM_main.py`. The complete parameter tables, ranges and limits of the RCAM are presented in [Chapter 2](thesis_extract/chapter_2_rcam_model.pdf) of my thesis.
@@ -34,12 +34,14 @@ The following nominal flight condition inputs are used for the results:
 
 (default CG position $X_{cg} = 0.23\bar{c}$, $Y_{cg} = 0.0\bar{c}$, $Z_{cg} = 0.10\bar{c}$):
 
-- **Desired trim velocity $V_a$:** `85 m/s` 
+- **Desired trim velocity ($V_a$):** `85 m/s` 
 
-- **Initial altitude $h$:** `1000 m`
+- **Initial altitude ($h$):** `1000 m`
 
 ---------------
->### CONSOLE OUTPUTS
+>### Terminal Output
+
+Entering inputs, the following results in terminal are shown.
 
 #### 1. **Simulation Header & Summary**
 
