@@ -41,9 +41,9 @@ The following nominal flight condition inputs are used for the results:
 ---------------
 >### Terminal Output
 
-Entering inputs, the following results in terminal are shown.
+After entering the inputs, the terminal displays the following results:
 
-#### 1. **Simulation Header & Summary**
+#### 1. **Simulation Header and Summary**
 
 Displays the aircraft information, selected flight condition, and the **MIL-HDBK-1797A** reference standard used for flying qualities evaluation.
 
@@ -54,20 +54,20 @@ Displays the aircraft information, selected flight condition, and the **MIL-HDBK
 
 #### 2. **Trim Condition Results** 
 
-Two summary tables are shown: the steady state trim vector $x_0$ and the control input vector $u_e$ required to maintain trim condition. These vectors are computed via SLSQP, converging to a residual of $8.9467 \times 10^{-10}$
+Two summary tables are displayed: the steady state trim vector ($x_0$) and the input vector ($u_e$) required to maintain trim condition. These vectors are computed via SLSQP, converging in this example to a residual of $8.9467 \times 10^{-10}$
 
-At the desired trim velocity $V_a = 85\text{m/s}$, straight and level is maintained with $\theta = \alpha = 0.3364^\circ$. It requires a elevator deflection of $\delta_e = -5.9689^\circ$, and symmetric throttle settings of $\delta_{th1} = \delta_{th2} = 4.5651^\circ$ which is within actuator limits.
+At the desired trim airspeed $V_a = 85\text{m/s}$, straight and level is maintained with $\theta = \alpha = 0.3364^\circ$. It requires a elevator deflection of $\delta_e = -5.9689^\circ$, and symmetric throttle settings of $\delta_{th1} = \delta_{th2} = 4.5651^\circ$ which is within actuator limits.
 
 > [!NOTE]
-> These trim vectors ( $x_0$,  $u_e$) are used to initialize the nonlinear time domain simulation in steady state, straight and level flight condition. They are also used to linearize around the trim and for control system design.
+> These trim vectors ( $x_0$,  $u_e$) are used to initialize the nonlinear time domain simulation in steady state, straight and level flight condition. They are also used to linearize around the trim condition and for control system design.
 
 <p align="center">
   <img src="img/trim_tables.png" width="500">
 </p>
 
-#### 3. **Decoupled linearized state space matrices ($A, B$)** 
+#### 3. **Decoupled Linearized State Space Matrices ($A, B$)** 
 
-Prints the linearized ($9 \times 9$) state matrix (reordered into decoupled longitudinal ($4 \times 4$) and lateral/directional ($5 \times 5$) submatrices) and ($9 \times 5$) control matrix via central finite differences. These matrices enable modal stability analysis and linear flight control system design.
+Displays the linearized $9 \times 9$ state matrix (reordered into decoupled longitudinal $4 \times 4$ and lateral-directional $5 \times 5$ submatrices) and ($9 \times 5$) control matrix via central finite differences. These matrices enable modal stability analysis and linear flight control system design.
 
 <p align="center">
   <img src="img/matrices.png" width="500">
