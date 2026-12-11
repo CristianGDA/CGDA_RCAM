@@ -279,7 +279,7 @@ B_{lt} = \begin{bmatrix}
 \end{array}
 $$
 
-Notice that the computed state space matrices are very close with the RCAM reference documentation[2] in most entries. However, A_lg(4,2) differs from −0.2765 (this toolkit) to −0.7675 (reference) suggesting a different trim attitude. Verification against the GARTEUR RCAM report (document[2] is a reference document) is unresolved.
+Notice that the computed state space matrices are very close with the RCAM reference documentation[2] in most entries. However, A_lg(4,2) differs from −0.2765 (this toolkit) to −0.7675 (reference) suggesting a different trim attitude. Verification against the complete GARTEUR RCAM report is pending.
 
 ## TOOLKIT INSTALLATION AND USAGE
 
