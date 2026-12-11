@@ -11,12 +11,16 @@ Flight dynamics toolkit for the twin engine Research Civil Aircraft Model (RCAM)
 ## OVERVIEW
 This toolkit models, simulates and evaluates the nonlinear and linearized 6-DoF flight dynamics of the GARTEUR RCAM around a steady, straight and level trim condition through the following implementations:
 
-1. **Nonlinear 6-DoF RCAM dynamics:** Implements the GARTEUR RCAM equations of motion including mass, inertia, and geometric parameters, aerodynamic forces and moments, and twin engine propulsion.
+1. **Nonlinear 6-DoF RCAM dynamics:** Implements the GARTEUR RCAM equations of motion and navigation including mass, inertia, and geometric parameters, aerodynamic forces and moments, and twin engine propulsion.
 2. **Actuator and engine dynamics:** Models actuator and engine throttle dynamics using first-order systems with position and rate saturations for all control inputs ($\delta_a$, $\delta_e$, $\delta_r$, $\delta_{th1}$, $\delta_{th2}$).
 3. **Trim solver:** Computes the steady state, straight and level flight condition via constrained numerical optimization (SLSQP).
 4. **Numerical linearization:** Extracts decoupled longitudinal and lateral-directional state space matrices ($A$, $B$) via central finite differences.
 5. **Flying qualities assessment:** Evaluates flight modes against **MIL-HDBK-1797A (Class III, Category B)** Level 1 criteria[3].
 6. **Nonlinear time domain response:** Compares ideal (instantaneous) control inputs against modeled actuator and engine throttle dynamics including rate and position limits, under doublet inputs.
+
+> [!IMPORTANT]
+> **Modeling Assumptions:** The equations of motion and navigation assume a flat, non rotating Earth with constant air density and gravity (no altitude effects). Consequently, trim computation only requires as input the airspeed and a reference altitude.
+
 
 ## RESULTS
 
