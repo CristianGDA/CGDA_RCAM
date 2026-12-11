@@ -279,7 +279,7 @@ B_{lt} = \begin{bmatrix}
 \end{array}
 $$
 
-Notice that the computed longitudinal and lateral-directional state space matrices are very close to the RCAM reference documentation[2], it confirms the numerical accuracy of this toolkit. 
+Notice that the computed state space matrices are very close with the RCAM reference documentation[2] in most entries. However, A_lg(4,2) differs from −0.2765 (this toolkit) to −0.7675 (reference) suggesting a different trim attitude.
 
 ## TOOLKIT INSTALLATION AND USAGE
 
