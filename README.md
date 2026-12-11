@@ -8,7 +8,6 @@ Flight dynamics toolkit for the twin engine Research Civil Aircraft Model (RCAM)
 > [!TIP]
 > If a PDF fails to load or appears blank in GitHub's web viewer, please download the file to open it locally.
 
----------------
 
 ## TABLE OF CONTENTS
 
